@@ -1,0 +1,259 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: Sans; src: url(fonts/LiberationSans-Regular.ttf); font-weight: 400; }
+@font-face { font-family: Sans; src: url(fonts/LiberationSans-Bold.ttf); font-weight: 700 900; }
+@font-face { font-family: Sans; src: url(fonts/LiberationSans-Italic.ttf); font-weight: 400; font-style: italic; }
+@font-face { font-family: MathIt; src: url(fonts/TeXGyreTermesX-Italic.otf); font-style: normal; }   
+@font-face { font-family: Mono; src: url(fonts/JetBrainsMono-Regular.ttf); font-weight: 400; }
+@font-face { font-family: Mono; src: url(fonts/JetBrainsMono-Bold.ttf); font-weight: 700; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: #fff; }
+body { position: relative; font-family: Sans; font-kerning: normal; text-rendering: optimizeLegibility; color: #222222; font-size: 7pt; line-height: 1.2; -webkit-font-smoothing: antialiased; }
+.a { position: absolute; }
+.mono { font-family: Mono; letter-spacing: -.02em; }
+.lab { font-size: 6.8pt; color: #555555; }
+.hd { font-size: 7pt; font-weight: 800; color: #222222; }
+.sc { font-size: 7.4pt; color: #222222; text-align: center; }
+.ttl { font-size: 8pt; font-weight: 800; }
+.sub { font-size: 6.8pt; color: #555555; }
+.cap { font-size: 6.8pt; color: #555555; }
+m { font-family: MathIt; font-size: 1.12em; font-weight: 400; }   
+svg { overflow: visible; }
+
+html,body{width:1280px!important;height:720px!important;overflow:hidden;background:#fff}
+#cam{position:absolute;left:0;top:0;width:495pt;height:156pt;transform-origin:0 0;will-change:transform}
+.st{opacity:0}
+#ov{position:absolute;left:0;top:0;pointer-events:none}
+#cap{position:absolute;left:0;right:0;bottom:0;height:96px;display:flex;align-items:center;justify-content:center;text-align:center;
+  font:500 29px/1.25 Sans;color:#1f2328;background:#fff;padding:0 40px;z-index:5}
+#card{position:absolute;inset:0;background:#fff;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0;pointer-events:none}
+#card h1{font:700 56px/1.15 Sans;color:#1f2328} #card p{font:400 25px/1.4 Sans;color:#4a525c;margin-top:20px;max-width:1000px}
+</style></head><body><div id="cam"><div class="st" data-i="0"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><circle cx="11" cy="9.5" r="5.2" fill="#222222"/><text x="11" y="9.5" text-anchor="middle" dominant-baseline="central" font-family="Sans" font-weight="700" font-size="6.4" fill="#fff">1</text></svg></div><div class="st" data-i="1"><div class="a" style="left:19.5pt;top:5pt;font-weight:700;font-size:7.4pt;color:#222222;white-space:nowrap">Image-to-code</div></div><div class="st" data-i="2"><div class="a" style="left:8.0pt;top:22pt;border:0.6pt solid #C8C8C8;border-radius:2pt;overflow:hidden;background:#fff"><div style="position:relative;width:74pt;height:37.0pt;overflow:hidden"><img src="img/ref.png" style="position:absolute;left:0;top:-7.4pt;width:74pt;height:48.1pt"><svg style="position:absolute;left:0;top:0" width="74pt" height="37.0pt" viewBox="0 20 200 100.0"></svg></div></div></div><div class="st" data-i="3"><div class="a lab" style="left:8.0pt;top:62.0pt;width:74pt;text-align:center;font-size:6.2pt">reference <m>x</m></div></div><div class="st" data-i="4"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><path d="M23 71.5 V77.1" stroke="#555555" stroke-width=".8"/><polygon points="21.1,76.69999999999999 23,80.1 24.9,76.69999999999999" fill="#555555"/></svg></div><div class="st" data-i="5"><div class="a" style="left:7pt;top:82.0pt;width:32pt;height:12pt;border-radius:6pt;background:#fff;border:.6pt solid #9A9A9A;text-align:center;line-height:11pt;font-weight:800;font-size:6.6pt">VLM</div></div><div class="st" data-i="6"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><path d="M40 88.0 H46" stroke="#555555" stroke-width=".8"/><polygon points="45.6,86.1 49,88.0 45.6,89.9" fill="#555555"/></svg></div><div class="st" data-i="7"><div class="a" style="left:50pt;top:82.0pt;width:30pt;height:12pt;border-radius:6pt;background:#fff;border:.6pt solid #9A9A9A;text-align:center;line-height:11pt;font-weight:700;font-size:6.5pt">code <m>y</m></div></div><div class="st" data-i="8"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><path d="M65 95.5 V101.1" stroke="#555555" stroke-width=".8"/><polygon points="63.1,100.69999999999999 65,104.1 66.9,100.69999999999999" fill="#555555"/></svg></div><div class="st" data-i="9"><div class="a lab" style="left:35pt;top:96.0pt;font-size:5.8pt;font-style:italic">render</div></div><div class="st" data-i="10"><div class="a" style="left:8.0pt;top:106.0pt;border:0.6pt solid #C8C8C8;border-radius:2pt;overflow:hidden;background:#fff"><div style="position:relative;width:74pt;height:37.0pt;overflow:hidden"><img src="img/out0.png" style="position:absolute;left:0;top:-7.4pt;width:74pt;height:48.1pt"><svg style="position:absolute;left:0;top:0" width="74pt" height="37.0pt" viewBox="0 20 200 100.0"><rect x="11.04" y="32.89" width="73.62" height="53.67999999999999" rx="7" fill="none" stroke="#B85450" stroke-width="2" stroke-dasharray="5 3"/><rect x="114.95" y="53.19" width="73.61999999999999" height="53.290000000000006" rx="7" fill="none" stroke="#B85450" stroke-width="2" stroke-dasharray="5 3"/></svg></div></div></div><div class="st" data-i="11"><div class="a lab" style="left:4.0pt;top:146.0pt;width:82pt;text-align:center;font-size:6.2pt;white-space:nowrap">render <m>x&#770;</m> of the code, with <span style="color:#B85450;font-weight:700">2 errors</span></div></div><div class="st" data-i="12"><div class="a" style="left:102pt;top:0pt;width:168pt;height:156pt;background:#EEF4FC;border-radius:3pt"></div></div><div class="st" data-i="13"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><circle cx="113" cy="9.5" r="5.2" fill="#3F6496"/><text x="113" y="9.5" text-anchor="middle" dominant-baseline="central" font-family="Sans" font-weight="700" font-size="6.4" fill="#fff">2</text></svg></div><div class="st" data-i="14"><div class="a" style="left:121.5pt;top:5pt;font-weight:700;font-size:7.4pt;color:#3F6496;white-space:nowrap">Who drew that pixel?</div></div><div class="st" data-i="15"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><path d="M91.5 124.5 H97.5" stroke="#555555" stroke-width=".8"/><polygon points="97.1,122.6 100.5,124.5 97.1,126.4" fill="#555555"/></svg></div><div class="st" data-i="16"><div class="a" style="left:127.70988558148682pt;top:47pt;transform-origin:0 0;transform:matrix(0.9135454576426009,0.22777252012244814,-0.4067366430758002,0.5115854562798565,0,0);width:92pt;height:46.0pt;overflow:hidden;border-radius:2pt;outline:0.7pt solid #1E222A"><div style="position:relative;width:92pt;height:46.0pt;overflow:hidden"><img src="img/id0.png" style="position:absolute;left:0;top:-9.2pt;width:92pt;height:59.8pt"><svg style="position:absolute;left:0;top:0" width="92pt" height="46.0pt" viewBox="0 20 200 100.0"></svg></div></div></div><div class="st" data-i="17"><div class="a" style="left:127.70988558148682pt;top:19pt;transform-origin:0 0;transform:matrix(0.9135454576426009,0.22777252012244814,-0.4067366430758002,0.5115854562798565,0,0);width:92pt;height:46.0pt;overflow:hidden;border-radius:2pt;outline:0.7pt solid #A0A0A0"><div style="position:relative;width:92pt;height:46.0pt;overflow:hidden"><img src="img/out0.png" style="position:absolute;left:0;top:-9.2pt;width:92pt;height:59.8pt"><svg style="position:absolute;left:0;top:0" width="92pt" height="46.0pt" viewBox="0 20 200 100.0"><polygon points="180.08,82.57 123.83,82.57 123.44,82.18 122.66,82.18 119.73,79.25 118.95,77.69 118.95,41.77 119.73,40.21 122.27,37.67 124.22,37.28 124.61,36.89 179.3,36.89 181.25,37.67 183.79,40.21 184.57,41.77 184.57,78.08 183.79,79.64 181.84,81.59 180.08,82.57" fill="none" stroke="#B85450" stroke-width="1.6" stroke-dasharray="4 3" stroke-linejoin="round"/></svg></div></div></div><div class="st" data-i="18"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><path d="M177.73966864955725 52.34022353872789 V99.0 H230 V119.8" fill="none" stroke="#3F6496" stroke-width="3.2" opacity=".14" stroke-linejoin="round"/><path d="M177.73966864955725 52.34022353872789 V99.0 H230 V119.8" fill="none" stroke="#3F6496" stroke-width=".9" stroke-dasharray="2.2 1.4"/><circle cx="177.73966864955725" cy="52.34022353872789" r="2.8" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="177.73966864955725" cy="52.34022353872789" r="2.8" fill="none" stroke="#3F6496" stroke-width=".9"/><circle cx="177.73966864955725" cy="80.34022353872788" r="2" fill="#fff" stroke="#3F6496" stroke-width=".9"/></svg></div><div class="st" data-i="19"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><line x1="181.73966864955725" y1="50.34022353872789" x2="213.75606768460608" y2="50.34022353872789" stroke="#3F6496" stroke-width=".45"/></svg></div><div class="st" data-i="20"><div class="a" style="left:216.75606768460608pt;top:42.34022353872789pt;line-height:1.12;font-size:6.6pt"><b>render <m>x&#770;</m></b><br><span style="color:#3F6496">pixel <m>p</m> is wrong</span></div></div><div class="st" data-i="21"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><line x1="181.73966864955725" y1="80.34022353872788" x2="213.75606768460608" y2="80.34022353872788" stroke="#3F6496" stroke-width=".45"/></svg></div><div class="st" data-i="22"><div class="a" style="left:216.75606768460608pt;top:72.34022353872788pt;line-height:1.12;font-size:6.6pt"><b>id render</b><br><span style="color:#3F6496"><m>p</m> → line 3</span></div></div><div class="st" data-i="23"><div class="a" style="left:108pt;top:104.0pt;width:156pt;height:47.0pt;background:#fff;border:.6pt solid #C9D6EA;border-radius:2pt"></div></div><div class="st" data-i="24"><div class="a" style="left:108.6pt;top:105.0pt;width:154.8pt;height:9.0pt;background:#FBEAE9"></div></div><div class="st" data-i="25"><div class="a mono" style="left:111pt;top:106.8pt;font-size:5.4pt;color:#8C8C8C">1</div></div><div class="st" data-i="26"><div class="a" style="left:117pt;top:107.3pt;width:4.6pt;height:4.6pt;border-radius:1pt;background:#F0A43A"></div></div><div class="st" data-i="27"><div class="a mono" style="left:124pt;top:106.6pt;font-size:5.6pt;white-space:nowrap">&lt;rect … fill="#E4DEF2"/&gt;</div></div><div class="st" data-i="28"><div class="a" style="left:252.8pt;top:106.3pt"><svg width="6.6pt" height="6.6pt" viewBox="0 0 10 10" style="display:block"><circle cx="5" cy="5" r="4.3" fill="#F8CECC" stroke="#B85450" stroke-width=".7"/><path d="M3.6 3.6 L6.4 6.4 M6.4 3.6 L3.6 6.4" stroke="#B85450" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div class="st" data-i="29"><div class="a mono" style="left:111pt;top:115.8pt;font-size:5.4pt;color:#8C8C8C">2</div></div><div class="st" data-i="30"><div class="a" style="left:117pt;top:116.3pt;width:4.6pt;height:4.6pt;border-radius:1pt;background:#5B2A86"></div></div><div class="st" data-i="31"><div class="a mono" style="left:124pt;top:115.6pt;font-size:5.6pt;white-space:nowrap">&lt;text …&gt;Encoder&lt;/text&gt;</div></div><div class="st" data-i="32"><div class="a" style="left:252.8pt;top:115.3pt"><svg width="6.6pt" height="6.6pt" viewBox="0 0 10 10" style="display:block"><circle cx="5" cy="5" r="4.3" fill="#D5E8D4" stroke="#4E8A3E" stroke-width=".7"/><path d="M3.2 5.2 L4.5 6.6 L7 3.6" stroke="#4E8A3E" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div class="st" data-i="33"><div class="a" style="left:108.6pt;top:123.0pt;width:154.8pt;height:9.0pt;background:#FBEAE9"></div></div><div class="st" data-i="34"><div class="a mono" style="left:111pt;top:124.8pt;font-size:5.4pt;color:#8C8C8C">3</div></div><div class="st" data-i="35"><div class="a" style="left:117pt;top:125.3pt;width:4.6pt;height:4.6pt;border-radius:1pt;background:#4BB4C8"></div></div><div class="st" data-i="36"><div class="a mono" style="left:124pt;top:124.6pt;font-size:5.6pt;white-space:nowrap">&lt;rect … y="58" …/&gt;</div></div><div class="st" data-i="37"><div class="a" style="left:252.8pt;top:124.3pt"><svg width="6.6pt" height="6.6pt" viewBox="0 0 10 10" style="display:block"><circle cx="5" cy="5" r="4.3" fill="#F8CECC" stroke="#B85450" stroke-width=".7"/><path d="M3.6 3.6 L6.4 6.4 M6.4 3.6 L3.6 6.4" stroke="#B85450" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div class="st" data-i="38"><div class="a mono" style="left:111pt;top:133.8pt;font-size:5.4pt;color:#8C8C8C">4</div></div><div class="st" data-i="39"><div class="a" style="left:117pt;top:134.3pt;width:4.6pt;height:4.6pt;border-radius:1pt;background:#14532D"></div></div><div class="st" data-i="40"><div class="a mono" style="left:124pt;top:133.6pt;font-size:5.6pt;white-space:nowrap">&lt;text …&gt;Decoder&lt;/text&gt;</div></div><div class="st" data-i="41"><div class="a" style="left:252.8pt;top:133.3pt"><svg width="6.6pt" height="6.6pt" viewBox="0 0 10 10" style="display:block"><circle cx="5" cy="5" r="4.3" fill="#D5E8D4" stroke="#4E8A3E" stroke-width=".7"/><path d="M3.2 5.2 L4.5 6.6 L7 3.6" stroke="#4E8A3E" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div class="st" data-i="42"><div class="a mono" style="left:111pt;top:142.8pt;font-size:5.4pt;color:#8C8C8C">5</div></div><div class="st" data-i="43"><div class="a" style="left:117pt;top:143.3pt;width:4.6pt;height:4.6pt;border-radius:1pt;background:#9A9A9A"></div></div><div class="st" data-i="44"><div class="a mono" style="left:124pt;top:142.6pt;font-size:5.6pt;white-space:nowrap">&lt;path d="M83 60 H115" …/&gt;</div></div><div class="st" data-i="45"><div class="a" style="left:252.8pt;top:142.3pt"><svg width="6.6pt" height="6.6pt" viewBox="0 0 10 10" style="display:block"><circle cx="5" cy="5" r="4.3" fill="#D5E8D4" stroke="#4E8A3E" stroke-width=".7"/><path d="M3.2 5.2 L4.5 6.6 L7 3.6" stroke="#4E8A3E" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div class="st" data-i="46"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><path d="M230 99.0 V119.8" fill="none" stroke="#3F6496" stroke-width=".9" stroke-dasharray="2.2 1.4"/><polygon points="228.1,119.39999999999999 230,122.8 231.9,119.39999999999999" fill="#3F6496"/></svg></div><div class="st" data-i="47"><div class="a" style="left:108.6pt;top:123.0pt;width:154.8pt;height:9.0pt;border:.9pt solid #3F6496;border-radius:1.5pt"></div></div><div class="st" data-i="48"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><path d="M265 127.5 H275 M275 37.75 V127.5" stroke="#3F6496" stroke-width=".8" fill="none"/><path d="M275 37.75 H279.5 M275 118.25 H279.5" stroke="#3F6496" stroke-width=".8" fill="none"/><polygon points="279.40000000000003,35.85 282.8,37.75 279.40000000000003,39.65" fill="#3F6496"/><polygon points="279.40000000000003,116.35 282.8,118.25 279.40000000000003,120.15" fill="#3F6496"/></svg></div><div class="st" data-i="49"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><circle cx="295" cy="9.5" r="5.2" fill="#222222"/><text x="295" y="9.5" text-anchor="middle" dominant-baseline="central" font-family="Sans" font-weight="700" font-size="6.4" fill="#fff">3</text></svg></div><div class="st" data-i="50"><div class="a" style="left:303.5pt;top:5pt;font-weight:700;font-size:7.4pt;color:#222222;white-space:nowrap">Training: fine-grained credit</div></div><div class="st" data-i="51"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><line x1="424" y1="18" x2="424" y2="69.5" stroke="#D9D9D9" stroke-width=".6" stroke-dasharray="2 2"/></svg></div><div class="st" data-i="52"><div class="a lab" style="left:316.0pt;top:19pt;width:20.4pt;text-align:center;font-size:5.6pt">line 1</div></div><div class="st" data-i="53"><div class="a lab" style="left:336.4pt;top:19pt;width:20.4pt;text-align:center;font-size:5.6pt">line 2</div></div><div class="st" data-i="54"><div class="a lab" style="left:356.8pt;top:19pt;width:20.4pt;text-align:center;font-size:5.6pt">line 3</div></div><div class="st" data-i="55"><div class="a lab" style="left:377.2pt;top:19pt;width:20.4pt;text-align:center;font-size:5.6pt">line 4</div></div><div class="st" data-i="56"><div class="a lab" style="left:397.6pt;top:19pt;width:20.4pt;text-align:center;font-size:5.6pt">line 5</div></div><div class="st" data-i="57"><div class="a" style="left:290pt;top:31pt;font-weight:800;font-size:6.4pt;color:#555555">GRPO</div></div><div class="st" data-i="58"><div class="a mono" style="left:317.2pt;top:29pt;width:99.6pt;height:11pt;background:#EFEFEF;border:.6pt solid #C4C4C4;border-radius:1.5pt;text-align:center;line-height:10pt;font-size:5.6pt;font-weight:700;color:#555555">+0.66</div></div><div class="st" data-i="59"><div class="a" style="left:290pt;top:46pt;font-weight:800;font-size:6.4pt;color:#3F6496">Ours</div></div><div class="st" data-i="60"><div class="a mono" style="left:317.2pt;top:44pt;width:18.0pt;height:11pt;background:#F8CECC;border:0.6pt solid #B85450;border-radius:1.5pt;text-align:center;line-height:10pt;font-size:5.6pt;font-weight:700;color:#B85450">−0.18</div></div><div class="st" data-i="61"><div class="a mono" style="left:337.59999999999997pt;top:44pt;width:18.0pt;height:11pt;background:#D5E8D4;border:0.6pt solid #4E8A3E;border-radius:1.5pt;text-align:center;line-height:10pt;font-size:5.6pt;font-weight:700;color:#4E8A3E">+1.64</div></div><div class="st" data-i="62"><div class="a mono" style="left:358.0pt;top:44pt;width:18.0pt;height:11pt;background:#F8CECC;border:0.6pt solid #B85450;border-radius:1.5pt;text-align:center;line-height:10pt;font-size:5.6pt;font-weight:700;color:#B85450">−0.96</div></div><div class="st" data-i="63"><div class="a mono" style="left:378.4pt;top:44pt;width:18.0pt;height:11pt;background:#D5E8D4;border:0.6pt solid #4E8A3E;border-radius:1.5pt;text-align:center;line-height:10pt;font-size:5.6pt;font-weight:700;color:#4E8A3E">+1.62</div></div><div class="st" data-i="64"><div class="a mono" style="left:398.8pt;top:44pt;width:18.0pt;height:11pt;background:#D5E8D4;border:0.6pt solid #4E8A3E;border-radius:1.5pt;text-align:center;line-height:10pt;font-size:5.6pt;font-weight:700;color:#4E8A3E">+0.97</div></div><div class="st" data-i="65"><div class="a lab" style="left:290pt;top:62.5pt;width:136pt;white-space:nowrap;font-size:5.7pt;line-height:1.15">GRPO: one score per sample; ours: one per element</div></div><div class="st" data-i="66"><div class="a" style="left:428pt;top:19pt;width:62pt;font-size:5.9pt;font-weight:700;color:#222222">LPIPS ↓, VFIG-Bench</div></div><div class="st" data-i="67"><div class="a" style="left:428pt;top:30.4pt;width:32pt;white-space:nowrap;font-size:5.3pt;color:#555555;font-weight:400">GRPO</div></div><div class="st" data-i="68"><div class="a" style="left:462pt;top:31pt;width:14.999999999999998pt;height:6.5pt;background:#A6A6A6"></div></div><div class="st" data-i="69"><div class="a" style="left:479.0pt;top:30.6pt;font-size:5.7pt;color:#555555">20.6</div></div><div class="st" data-i="70"><div class="a" style="left:428pt;top:41.4pt;width:32pt;white-space:nowrap;font-size:5.3pt;color:#3F6496;font-weight:700">Ours</div></div><div class="st" data-i="71"><div class="a" style="left:462pt;top:42pt;width:11.577669902912621pt;height:6.5pt;background:#3F6496"></div></div><div class="st" data-i="72"><div class="a" style="left:475.57766990291265pt;top:41.6pt;font-size:5.7pt;color:#555555">15.9</div></div><div class="st" data-i="73"><div class="a" style="left:428pt;top:55pt;width:62pt;font-size:6.6pt;font-weight:700;color:#4E8A3E">LPIPS 23% lower</div></div><div class="st" data-i="74"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><line x1="290" y1="78.0" x2="491" y2="78.0" stroke="#D0D0D0" stroke-width=".6"/></svg></div><div class="st" data-i="75"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><circle cx="295" cy="90.0" r="5.2" fill="#222222"/><text x="295" y="90.0" text-anchor="middle" dominant-baseline="central" font-family="Sans" font-weight="700" font-size="6.4" fill="#fff">4</text></svg></div><div class="st" data-i="76"><div class="a" style="left:303.5pt;top:85.5pt;font-weight:700;font-size:7.4pt;color:#222222;white-space:nowrap">Editing: targeted fixes</div></div><div class="st" data-i="77"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><line x1="424" y1="98.5" x2="424" y2="150.0" stroke="#D9D9D9" stroke-width=".6" stroke-dasharray="2 2"/></svg></div><div class="st" data-i="78"><div class="a mono" style="left:291pt;top:102.5pt;font-size:5.5pt;font-weight:700;color:#3F6496;white-space:nowrap">who_draws(p)</div></div><div class="st" data-i="79"><div class="a mono" style="left:350pt;top:102.5pt;font-size:5.5pt;white-space:nowrap"><span style="color:#8C8C8C">→</span> line 3</div></div><div class="st" data-i="80"><div class="a mono" style="left:291pt;top:113.5pt;font-size:5.5pt;font-weight:700;color:#3F6496;white-space:nowrap">fit(line=3)</div></div><div class="st" data-i="81"><div class="a mono" style="left:350pt;top:113.5pt;font-size:5.5pt;white-space:nowrap"><span style="color:#8C8C8C">→</span> y 58 → 40</div></div><div class="st" data-i="82"><div class="a mono" style="left:291pt;top:124.5pt;font-size:5.5pt;font-weight:700;color:#3F6496;white-space:nowrap">findings</div></div><div class="st" data-i="83"><div class="a mono" style="left:350pt;top:124.5pt;font-size:5.5pt;white-space:nowrap"><span style="color:#8C8C8C">→</span> 2 edits, verified</div></div><div class="st" data-i="84"><div class="a lab" style="left:291pt;top:137.5pt;font-size:5.8pt;white-space:nowrap">the tools report; a VLM agent edits</div></div><div class="st" data-i="85"><div class="a" style="left:428pt;top:99.5pt;width:62pt;font-size:5.9pt;font-weight:700;color:#222222">LPIPS ↓, Sonnet 5.5</div></div><div class="st" data-i="86"><div class="a" style="left:428pt;top:110.9pt;width:32pt;white-space:nowrap;font-size:5.3pt;color:#555555;font-weight:400">Claude Code</div></div><div class="st" data-i="87"><div class="a" style="left:462pt;top:111.5pt;width:15.0pt;height:6.5pt;background:#A6A6A6"></div></div><div class="st" data-i="88"><div class="a" style="left:479.0pt;top:111.1pt;font-size:5.7pt;color:#555555">4.1</div></div><div class="st" data-i="89"><div class="a" style="left:428pt;top:121.9pt;width:32pt;white-space:nowrap;font-size:5.3pt;color:#3F6496;font-weight:700">+ ours</div></div><div class="st" data-i="90"><div class="a" style="left:462pt;top:122.5pt;width:12.38498789346247pt;height:6.5pt;background:#3F6496"></div></div><div class="st" data-i="91"><div class="a" style="left:476.3849878934625pt;top:122.1pt;font-size:5.7pt;color:#555555">3.4</div></div><div class="st" data-i="92"><div class="a" style="left:428pt;top:135.5pt;width:62pt;font-size:6.6pt;font-weight:700;color:#4E8A3E">LPIPS 17% lower</div></div><div class="st" data-i="93"><div class="a" style="left:428pt;top:144.5pt;width:68pt;font-size:5.4pt;color:#555555;white-space:nowrap">open 27B: 22% lower</div></div><div class="st" data-i="94"><div class="a lab" style="left:110pt;top:95.5pt;font-size:6.2pt;font-weight:700;color:#555555">code</div></div><div class="st" data-i="95"><svg class="a" style="left:0;top:0" width="495pt" height="156pt" viewBox="0 0 495 156"><path d="M80 88.0 H96.0 V109.5 H105.2" fill="none" stroke="#8C8C8C" stroke-width=".7" stroke-dasharray="2 1.3"/><polygon points="105.0,107.6 108.4,109.5 105.0,111.4" fill="#8C8C8C"/></svg></div><svg id="ov" width="495pt" height="156pt" viewBox="0 0 495 156"></svg></div><div id="cap"><span></span></div><div id="card"><h1>Who Drew That Pixel?</h1><p></p></div><script>const FW = 495, FH = 156;
+/* Timeline of the teaser. Elements are addressed by their index in fig1.py's element list. */
+document.fonts.ready.then(function () {
+  'use strict';
+  const VIDEO = location.search.includes('video'), PX = 4 / 3;
+  const cam = document.getElementById('cam'), ov = document.getElementById('ov'), capEl = document.querySelector('#cap span'), card = document.getElementById('card');
+  const W = [...document.querySelectorAll('.st')];
+  const NS = 'http://www.w3.org/2000/svg';
+  const clamp = v => Math.max(0, Math.min(1, v)), ease = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2,
+    out = p => 1 - Math.pow(1 - p, 3), back = p => { const c = 1.70158; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
+
+  // ---- targets: a whole element (wrapper) or one node inside it
+  const cr = cam.getBoundingClientRect();
+  function bbox(node) {
+    let a = [1e9, 1e9, -1e9, -1e9];
+    const kids = node.matches('.st') ? (node.firstElementChild.tagName === 'svg' ? [...node.firstElementChild.children] : [node.firstElementChild]) : [node];
+    for (const k of kids) { const r = k.getBoundingClientRect(); if (!r.width && !r.height) continue; a = [Math.min(a[0], r.left - cr.left), Math.min(a[1], r.top - cr.top), Math.max(a[2], r.right - cr.left), Math.max(a[3], r.bottom - cr.top)]; }
+    return a;
+  }
+  const T = new Map();   // node -> {node, wrap, bb, key, bumps}
+  function tgt(i, q, n) {
+    const node = q ? W[i].querySelectorAll(q)[n || 0] : W[i];
+    if (!T.has(node)) T.set(node, {node, wrap: !q, bb: bbox(node), key: null, bumps: []});
+    if (q) W[i].dataset.sub = 1;
+    return T.get(node);
+  }
+  // ---- script
+  let t = VIDEO ? 2.9 : 1.5;   // the page opens on a short title card, then the figure builds from empty
+  const cams = [], caps = [], fx = [];
+  const add = (i, kind, d = .45, o = {}) => { for (const j of [].concat(i)) { const g = Array.isArray(j) ? tgt(...j) : tgt(j); g.key = Object.assign({t, d, kind}, o); } };
+  const bump = (i, q, n) => tgt(i, q, n).bumps.push(t);
+  const wait = s => { t += s; };
+  const camTo = (k, d = 1.3) => cams.push({t, d, k});
+  const cap = s => caps.push({t, s});
+  const mk = (tag, at) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); return e; };
+  const draws = [];      // paths revealed along their length through a mask (dashed strokes stay dashed)
+  let nmask = 0;
+  function masked(svg, nodes, ds) {
+    const id = 'm' + nmask++, defs = mk('defs', {}), mask = mk('mask', {id, maskUnits: 'userSpaceOnUse', x: -20, y: -20, width: FW + 40, height: FH + 40});
+    const mps = ds.map(d => mk('path', {d, fill: 'none', stroke: '#fff', 'stroke-width': 9, 'stroke-linecap': 'butt'}));
+    mps.forEach(m => mask.appendChild(m)); defs.appendChild(mask); svg.insertBefore(defs, svg.firstChild);
+    nodes.forEach(n => n.setAttribute('mask', `url(#${id})`));
+    return mps.map(m => { const len = m.getTotalLength(); m.setAttribute('stroke-dasharray', len); m.setAttribute('stroke-dashoffset', len); return {m, len}; });
+  }
+  function draw(i, d) {  // an arrow: its line is drawn, then its head pops
+    const svg = W[i].querySelector('svg'), path = svg.querySelector('path');
+    const [mp] = masked(svg, [path], [path.getAttribute('d')]); draws.push({t, d, ...mp});
+    const hs = [...svg.children].filter(n => n.tagName === 'polygon'), t0 = t; t = t0 + d - .08; hs.forEach(h => add([[i, 'svg > polygon', hs.indexOf(h)]], 'pop', .3)); t = t0;
+  }
+  let forkM = null;
+  function fork(k, d) {  // the fork to panels 3 and 4, one branch at a time
+    const svg = W[48].querySelector('svg'), ps = [...svg.querySelectorAll('path')];
+    if (!forkM) {
+      const a = ps[0].getAttribute('d').match(/-?[\d.]+/g).map(Number), b = ps[1].getAttribute('d').match(/-?[\d.]+/g).map(Number);
+      const [xs, ym, xf, , yt, yb] = a, xe = b[2], y2 = b[4];
+      forkM = [masked(svg, [ps[0]], [`M${xs} ${ym} H${xf} V${yt}`, `M${xf} ${Math.min(ym, y2)} V${Math.max(yb, y2) + .01}`]),
+               masked(svg, [ps[1]], [`M${xf} ${yt} H${xe}`, `M${xf} ${y2} H${xe}`])];
+    }
+    draws.push({t, d: d * .6, ...forkM[0][k]}); draws.push({t: t + (k ? 0 : d * .55), d: d * (k ? 1 : .45), ...forkM[1][k]});
+    const t0 = t; t = t0 + d - .08; add([[48, 'svg > polygon', k]], 'pop', .3); t = t0;
+  }
+  const S0 = 600 / (FH * PX);
+  const CAM = {
+    L: [6 * PX * S0, 12, S0],
+    Z: [640 - (102 + 84) * PX * 4.1, 300 - 50 * PX * 4.1, 4.1],
+    R: [-(FW - 1280 / (PX * S0) + 3) * PX * S0, 12, S0],
+    A: [20, (624 - FH * PX * 1240 / (FW * PX)) / 2, 1240 / (FW * PX)],
+    F: [20, 14, 1240 / (FW * PX)],
+  };
+  cams.push({t: 0, d: 0, k: 'L'});
+
+  // Pace: after a new caption nothing moves for a moment, and a caption stays long enough to be read (settle).
+  let capT = 0, capW = 0;
+  const say = s => { cap(s); capT = t; capW = s.split(' ').length; wait(.45); };
+  const settle = (x = .8) => { t = Math.max(t + x, capT + 1.3 + .2 * capW); };
+  // (1) image-to-code: the code pill points both to the code itself (plain, no colors or marks yet) and to its render
+  say('A model writes code for a reference image.');
+  add([0, 1], 'fade'); wait(.4); add(2, 'pop', .55); wait(.4); add(3, 'fade'); wait(.9);
+  draw(4, .45); wait(.45); add(5, 'pop'); wait(.7);
+  draw(6, .4); wait(.4); add(7, 'pop'); wait(.9);
+  draw(95, 1.0); add([23, 94], 'fade', .5); wait(.35);
+  for (const row of [[25, 27], [29, 31], [34, 36], [38, 40], [42, 44]]) { add(row, 'fade', .3); wait(.18); }
+  settle(1.0);
+  say('The code renders with two errors.');
+  draw(8, .5); add(9, 'fade'); wait(.55); add(10, 'fade', .6); wait(1.2);
+  add([[10, 'svg rect', 0]], 'pop', .5); wait(.8); add([[10, 'svg rect', 1]], 'pop', .5); wait(.5); add(11, 'fade'); settle(1.2);
+  // (2) who drew that pixel
+  say('Which code drew the wrong pixels?');
+  draw(15, .5); add(12, 'fade', .7); add([13, 14], 'fade'); wait(.6);
+  camTo('Z'); add(17, 'slide', .9, {dx: -60, dy: 30}); wait(1.7);
+  add([[18, 'svg > *', 2], [18, 'svg > *', 3]], 'pop', .4); fx.push({kind: 'pulse', t, d: 2.0, ref: [18, 'svg > *', 3]}); wait(.6);
+  add([19, 20], 'fade'); settle(1.5);
+  camTo('L'); wait(1.3);
+  say('Give every line of code its own color.');
+  for (const i of [26, 30, 35, 39, 43]) { add(i, 'pop', .4); wait(.32); }
+  settle(.9);
+  say('Render again with these colors: the id render.');
+  add(16, 'slide', 1.0, {dx: 0, dy: -28 * PX}); wait(1.2); [26, 30, 35, 39, 43].forEach(i => bump(i)); wait(.8);
+  add([[18, 'svg > *', 4]], 'pop', .4); wait(.4); add([21, 22], 'fade'); settle(1.5);
+  say('Now every pixel names the line that drew it.');
+  fx.push({kind: 'beam', t, d: 2.0}); wait(1.95); add([[46, 'svg > polygon', 0]], 'pop', .3); wait(.2); add(47, 'pop', .45); settle(1.3);
+  say('So each line can be judged by the element it draws.');
+  add(33, 'fade', .3); add(37, 'pop'); wait(.9); add(24, 'fade', .3); add(28, 'pop'); wait(.6); add(32, 'pop'); wait(.4); add(41, 'pop'); wait(.4); add(45, 'pop'); settle(1.3);
+  // (3) training: the first branch of the fork
+  camTo('R'); wait(1.1);
+  say('Training: GRPO gives every line of a sample the same credit.');
+  fork(0, .9); wait(.7); add([49, 50, 51], 'fade'); wait(.5);
+  for (const i of [52, 53, 54, 55, 56]) { add(i, 'fade', .25); wait(.12); }
+  add(57, 'fade'); wait(.4); add(58, 'wipe', .8, {dir: 'r'}); settle(1.7);
+  say('RA-GRPO gives each line the credit of the element it draws.');
+  add(59, 'fade'); wait(.5);
+  [[60, 28], [61, 32], [62, 37], [63, 41], [64, 45]].forEach(([c, v]) => { add(c, 'pop', .4); bump(v); wait(.55); });
+  add(65, 'fade'); settle(1.5);
+  say('23% lower LPIPS than GRPO on VFIG-Bench.');
+  add(66, 'fade'); wait(.3); add(67, 'fade'); add(68, 'grow', .6); wait(.6); add(69, 'fade'); add(70, 'fade'); add(71, 'grow', .6); wait(.6); add(72, 'fade'); wait(.4); add(73, 'pop'); settle(1.5);
+  // (4) editing: the second branch
+  say('Editing: as tools, the same attribution tells a coding agent which line to fix.');
+  fork(1, .9); wait(.7); add([74, 75, 76, 77], 'fade'); wait(.7);
+  for (const [a, b] of [[78, 79], [80, 81], [82, 83]]) { add(a, 'fade', .3); wait(.5); add(b, 'wipe', .4, {dir: 'r'}); wait(1.15); }
+  add(84, 'fade'); settle(1.4);
+  say('The agent edits the two lines, and both errors are gone.');
+  const fix = {t0: t}; wait(1.1); fix.e1 = t; wait(2.1); fix.e2 = t; wait(1.9); fix.lp = t; wait(1.8); fix.t1 = t; wait(.6);
+  say('Claude Code reaches 17% lower LPIPS with these tools.');
+  add(85, 'fade'); wait(.3); add(86, 'fade'); add(87, 'grow', .6); wait(.6); add(88, 'fade'); add(89, 'fade'); add(90, 'grow', .6); wait(.6); add(91, 'fade'); wait(.4); add(92, 'pop'); add(93, 'fade'); settle(1.5);
+  camTo('A', 1.2); say('Render attribution: visual feedback that reaches the responsible code.'); wait(2.6);
+  const T_FIG = t;
+  if (VIDEO) wait(3.0); else { camTo('F', .6); cap(''); wait(.65); }
+  const DUR = t;
+  for (const g of T.values()) if (!g.key) throw new Error('target without keyframe');
+  W.forEach((w, i) => { if (!T.has(w) && !w.dataset.sub) throw new Error('element not in timeline: ' + i); if (!T.has(w)) w.style.opacity = 1; });
+
+  // ---- overlays: a pulse on the wrong pixel, and a dot that runs along the beam to line 3
+  const beamSvg = W[18].querySelector('svg'), beam = [...beamSvg.children].slice(0, 2), bd = beam[1].getAttribute('d'), bl = beam[1].getTotalLength();
+  const defs = mk('defs', {}), mask = mk('mask', {id: 'bm', maskUnits: 'userSpaceOnUse', x: 0, y: 0, width: FW, height: FH}), mp = mk('path', {d: bd, fill: 'none', stroke: '#fff', 'stroke-width': 9, 'stroke-dasharray': bl});
+  mask.appendChild(mp); defs.appendChild(mask); beamSvg.insertBefore(defs, beamSvg.firstChild); beam.forEach(b => b.setAttribute('mask', 'url(#bm)'));
+  W[46].querySelector('svg path').setAttribute('mask', 'url(#bm)');
+  const dot = mk('circle', {r: 2.3, fill: '#3F6496', stroke: '#fff', 'stroke-width': .9}), ring = mk('circle', {fill: 'none', stroke: '#B85450', 'stroke-width': 1.1});
+  ov.appendChild(ring); ov.appendChild(dot);
+  const pc = fx.find(f => f.kind === 'pulse'), pn = W[pc.ref[0]].querySelectorAll(pc.ref[1])[pc.ref[2]], P0 = [+pn.getAttribute('cx'), +pn.getAttribute('cy')];
+  const bf = fx.find(f => f.kind === 'beam');
+  // the agent's edits, on a card over the tool list of panel 4: two code lines change and the real render follows
+  const ptv = (n, k) => parseFloat(W[n].firstElementChild.style[k]);
+  const cx = ptv(78, 'left') - 4, cy = ptv(78, 'top') - 4, cw = ptv(85, 'left') - 7 - cx, ch = FH - 1 - cy;
+  const fxc = document.createElement('div'); fxc.className = 'a';
+  fxc.style.cssText = `left:${cx}pt;top:${cy}pt;width:${cw}pt;height:${ch}pt;background:#fff;border:.7pt solid #C9D6EA;border-radius:3pt;opacity:0;box-shadow:0 1pt 4pt rgba(40,60,90,.12)`;
+  const sw = c => `<span style="display:inline-block;width:5pt;height:5pt;border-radius:1pt;background:${c};border:.4pt solid #999;vertical-align:-.6pt"></span>`;
+  fxc.innerHTML = `<div class="a" style="left:5pt;top:4pt;font-weight:700;font-size:6pt;color:#3F6496;white-space:nowrap">The agent edits the code</div>
+    <div class="a mono" style="left:5pt;top:17pt;font-size:5.5pt;white-space:nowrap"><span style="color:#999">3</span>&nbsp; … y="<b class="yv">58</b>"</div>
+    <div class="a mono" style="left:5pt;top:29pt;font-size:5.5pt;white-space:nowrap"><span style="color:#999">1</span>&nbsp; … fill=<span class="fv" style="display:inline-block;width:5.4pt;height:5.4pt;border-radius:1pt;border:.4pt solid #999;vertical-align:-.7pt"></span></div>
+    <div class="a lp" style="left:5pt;top:42pt;font-size:6pt;font-weight:700;color:#3D8A4A;white-space:nowrap">LPIPS .082 → .007</div>`;
+  const tw = 74 * .82, thb = document.createElement('div'); thb.className = 'a';
+  thb.style.cssText = `left:${cw - tw - 5}pt;top:12pt;width:${tw}pt;height:${tw * .5}pt;border:.6pt solid #C9C9C9;border-radius:2pt;overflow:hidden;background:#fff`;
+  thb.innerHTML = `<svg width="100%" height="100%" viewBox="0 20 200 100"><defs><marker id="car" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+    <rect class="enc" x="16" y="38" width="64" height="44" rx="5" fill="#E4DEF2"/><text x="48" y="66" text-anchor="middle" font-family="Sans" font-weight="700" font-size="13" fill="#2A2A2A">Encoder</text>
+    <rect class="dec" x="120" y="58" width="64" height="44" rx="5" fill="#E4DEF2"/><text x="152" y="66" text-anchor="middle" font-family="Sans" font-weight="700" font-size="13" fill="#2A2A2A">Decoder</text>
+    <path d="M83 60 H115" stroke="#555555" stroke-width="2.6" marker-end="url(#car)"/>
+    <rect class="rg" x="12" y="34" width="72" height="52" rx="7" fill="none" stroke="#B85450" stroke-width="2" stroke-dasharray="5 3"/>
+    <rect class="rg" x="116" y="54" width="72" height="52" rx="7" fill="none" stroke="#B85450" stroke-width="2" stroke-dasharray="5 3"/></svg>`;
+  fxc.appendChild(thb); cam.insertBefore(fxc, ov);
+  const tsvg = thb.querySelector('svg'), rings = [...tsvg.querySelectorAll('.rg')], enc = tsvg.querySelector('.enc'), dec = tsvg.querySelector('.dec');
+  const ticks = [[48, 100], [152, 100]].map(([x, y]) => { const g = mk('g', {transform: `translate(${x} ${y})`}); g.innerHTML = '<g><circle r="9" fill="#EAF4EC" stroke="#3D8A4A" stroke-width="1.6"/><path d="M-4 0.4 L-1.2 3.4 L4.4 -3" fill="none" stroke="#3D8A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>'; tsvg.appendChild(g); return g.firstChild; });
+  const mix = (a, b, q) => '#' + [1, 3, 5].map(k => Math.round(parseInt(a.substr(k, 2), 16) * (1 - q) + parseInt(b.substr(k, 2), 16) * q).toString(16).padStart(2, '0')).join('');
+  const yv = fxc.querySelector('.yv'), fv = fxc.querySelector('.fv'), lp = fxc.querySelector('.lp');
+
+  function apply(g, now) {
+    const k = g.key, raw = (now - k.t) / k.d, p = clamp(raw), s = g.node.style, [x0, y0, x1, y1] = g.bb;
+    let op = 1, tr = '', clip = '';
+    if (raw <= 0) op = 0;
+    else if (k.kind === 'fade') op = out(p);
+    else if (k.kind === 'pop') { op = clamp(p * 2.5); tr = `scale(${.55 + .45 * back(p)})`; }
+    else if (k.kind === 'slide') { op = out(p); const e = 1 - out(p); tr = `translate(${k.dx * e}px,${k.dy * e}px)`; }
+    else if (k.kind === 'grow') tr = `scaleX(${Math.max(.001, out(p))})`;
+    else if (k.kind === 'wipe') {
+      const e = ease(p), m = 4, a = [x0 - m, y0 - m, x1 + m, y1 + m];
+      if (k.dir === 'r') a[2] = a[0] + (a[2] - a[0]) * e; else if (k.dir === 'd') a[3] = a[1] + (a[3] - a[1]) * e;
+      clip = `polygon(${a[0]}px ${a[1]}px,${a[2]}px ${a[1]}px,${a[2]}px ${a[3]}px,${a[0]}px ${a[3]}px)`;
+    }
+    let b = 1; for (const bt of g.bumps) { const q = (now - bt) / .45; if (q > 0 && q < 1) b = 1 + .55 * Math.sin(Math.PI * q); }
+    if (b !== 1) tr += ` scale(${b})`;
+    s.opacity = op;
+    if (g.wrap) { s.transformOrigin = k.kind === 'grow' ? `${x0}px ${(y0 + y1) / 2}px` : `${(x0 + x1) / 2}px ${(y0 + y1) / 2}px`; s.transform = tr || 'none'; s.clipPath = clip || 'none'; }
+    else { s.transformBox = 'fill-box'; s.transformOrigin = 'center'; s.transform = tr || 'none'; }
+  }
+  function render(now) {
+    for (const g of T.values()) apply(g, now);
+    // camera
+    let i = 0; while (i + 1 < cams.length && cams[i + 1].t <= now) i++;
+    const c = cams[i], to = CAM[c.k], from = i ? CAM[cams[i - 1].k] : to, e = c.d ? ease(clamp((now - c.t) / c.d)) : 1, v = from.map((f, j) => f + (to[j] - f) * e);
+    cam.style.transform = `translate(${v[0]}px,${v[1]}px) scale(${v[2]})`;
+    // caption
+    let j = -1; while (j + 1 < caps.length && caps[j + 1].t <= now) j++;
+    const cur = j >= 0 ? caps[j] : null, nx = caps[j + 1];
+    capEl.textContent = cur ? cur.s : '';
+    capEl.style.opacity = cur ? Math.min(clamp((now - cur.t) / .3), nx ? clamp((nx.t - now) / .2) : 1) : 0;
+    // overlays
+    const pp = (now - pc.t) / pc.d;
+    if (pp > 0 && pp < 1) { const q = (pp * 2) % 1; ring.setAttribute('cx', P0[0]); ring.setAttribute('cy', P0[1]); ring.setAttribute('r', 3 + 9 * q); ring.style.opacity = 1 - q; } else ring.style.opacity = 0;
+    for (const dr of draws) dr.m.setAttribute('stroke-dashoffset', dr.len * (1 - ease(clamp((now - dr.t) / dr.d))));
+    fxc.style.opacity = out(clamp((now - fix.t0) / .6)) - clamp((now - fix.t1) / .5);
+    const a1 = ease(clamp((now - fix.e1) / 1.1)), a2 = ease(clamp((now - fix.e2) / 1.0));   // line 3 (Decoder moves up), then line 1 (Encoder recolors)
+    const y = 58 - 18 * a1; yv.textContent = Math.round(y); yv.style.color = a1 > 0 ? (a1 < 1 ? '#B8860B' : '#2E7D3A') : '';
+    dec.setAttribute('y', y); rings[1].setAttribute('y', y - 4); rings[1].style.opacity = 1 - clamp((now - fix.e1 - .9) / .3);
+    const fc = mix('#E4DEF2', '#D3EBE3', a2); fv.style.background = fc; enc.setAttribute('fill', fc); rings[0].style.opacity = 1 - clamp((now - fix.e2 - .8) / .3);
+    [[ticks[1], fix.e1 + 1.0], [ticks[0], fix.e2 + .9]].forEach(([k, t0]) => { const q = clamp((now - t0) / .4); k.style.opacity = clamp(q * 2); k.style.transform = `scale(${.5 + .5 * back(q)})`; });
+    lp.style.opacity = out(clamp((now - fix.lp) / .5));
+    const bp = clamp((now - bf.t) / bf.d), be = ease(bp);
+    mp.setAttribute('stroke-dashoffset', bl * (1 - be));
+    if (bp > 0 && bp < 1) { const pt = beam[1].getPointAtLength(bl * be); dot.setAttribute('cx', pt.x); dot.setAttribute('cy', pt.y); dot.style.opacity = 1; } else dot.style.opacity = 0;
+    if (!VIDEO) { card.querySelector('h1').textContent = 'Render Attribution'; card.querySelector('p').textContent = 'Visual feedback that reaches the responsible code'; card.style.opacity = 1 - clamp((now - .9) / .5); }
+    if (VIDEO) {
+      card.querySelector('h1').textContent = 'Who Drew That Pixel?';
+      const endc = now > T_FIG;
+      card.querySelector('p').textContent = endc ? 'Paper, code and models: render-attribution.github.io' : 'Fine-Grained Visual Attribution for Image-to-Code Generation and Editing';
+      card.style.opacity = endc ? clamp((now - T_FIG) / .6) : 1 - clamp((now - 2.2) / .6);
+    }
+  }
+  // ---- player
+  const T0 = 0;
+  let now = T0, playing = false, last = 0, rate = 1;
+  const TZ = window.TZ = {dur: DUR, onstate: null, caps, ends: [...T.values()].map(g => g.key.t + g.key.d).concat(draws.map(d => d.t + d.d), [bf.t + bf.d, fix.lp + .5]),
+    seek(v) { now = Math.max(T0, Math.min(DUR, v)); render(now); emit(); },
+    play() { if (now >= DUR) now = T0; if (!playing) { playing = true; last = performance.now(); requestAnimationFrame(tick); } emit(); },
+    pause() { playing = false; emit(); },
+    get t() { return now; }, get rate() { return rate; }, set rate(v) { rate = v; emit(); }, get playing() { return playing; }, get done() { return now >= DUR; }};
+  function emit() { if (TZ.onstate) TZ.onstate(); }
+  function tick(ts) { if (!playing) return; now = Math.min(DUR, now + rate * (ts - last) / 1000); last = ts; render(now); if (now >= DUR) playing = false; emit(); if (playing) requestAnimationFrame(tick); }
+  if (location.search.includes('end')) now = DUR;
+  render(now); window.TZready = true;
+});
+</script></body></html>

@@ -1,0 +1,255 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: Sans; src: url(../../teaser/fonts/LiberationSans-Regular.ttf); font-weight: 400; }
+@font-face { font-family: Sans; src: url(../../teaser/fonts/LiberationSans-Bold.ttf); font-weight: 700 900; }
+@font-face { font-family: Sans; src: url(../../teaser/fonts/LiberationSans-Italic.ttf); font-weight: 400; font-style: italic; }
+@font-face { font-family: MathIt; src: url(../../teaser/fonts/TeXGyreTermesX-Italic.otf); font-style: normal; }   
+@font-face { font-family: Mono; src: url(../../teaser/fonts/JetBrainsMono-Regular.ttf); font-weight: 400; }
+@font-face { font-family: Mono; src: url(../../teaser/fonts/JetBrainsMono-Bold.ttf); font-weight: 700; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: #fff; }
+body { position: relative; font-family: Sans; font-kerning: normal; text-rendering: optimizeLegibility; color: #222222; font-size: 7pt; line-height: 1.2; -webkit-font-smoothing: antialiased; }
+.a { position: absolute; }
+.mono { font-family: Mono; letter-spacing: -.02em; }
+.lab { font-size: 6.8pt; color: #555555; }
+.hd { font-size: 7pt; font-weight: 800; color: #222222; }
+.sc { font-size: 7.4pt; color: #222222; text-align: center; }
+.ttl { font-size: 8pt; font-weight: 800; }
+.sub { font-size: 6.8pt; color: #555555; }
+.cap { font-size: 6.8pt; color: #555555; }
+m { font-family: MathIt; font-size: 1.12em; font-weight: 400; }   
+svg { overflow: visible; }
+
+html,body{width:1280px!important;height:720px!important;overflow:hidden;background:#fff}
+#cam{position:absolute;left:0;top:0;width:1280px;height:624px;transform-origin:0 0}
+.st{opacity:0}
+#cap{position:absolute;left:0;right:0;bottom:0;height:96px;display:flex;align-items:center;justify-content:center;text-align:center;
+  font:500 29px/1.25 Sans;color:#1f2328;background:#fff;padding:0 40px;z-index:5}
+#card{position:absolute;inset:0;background:#fff;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0;pointer-events:none}
+#card h1{font:700 56px/1.15 Sans;color:#1f2328} #card p{font:400 25px/1.4 Sans;color:#4a525c;margin-top:20px;max-width:1000px}
+b{font-weight:700}
+</style></head><body><div id="cam"><div class="st" data-n="ref" data-s="1"><div class="a" style="left:36px;top:30px;width:400px;height:236px;background:#fff;border:1.5px solid #D5D9DE;border-radius:10px"><div class="a" style="left:14px;top:9px;font:700 15px Sans;color:#555555;white-space:nowrap">Reference</div><div class="a" style="left:10px;top:38px;width:380px;height:190px;"><svg class="r" width="380" height="190.0" viewBox="0 20 200 100" style="display:block"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs><rect class="enc" x="16" y="38" width="64" height="44" rx="5" fill="#D3EBE3"/><text x="48" y="66" text-anchor="middle" font-family="Sans" font-weight="700" font-size="13" fill="#2A2A2A">Encoder</text><rect class="dec" x="120" y="38" width="64" height="44" rx="5" fill="#E4DEF2"/><text x="152" y="66" text-anchor="middle" font-family="Sans" font-weight="700" font-size="13" fill="#2A2A2A">Decoder</text><rect class="hl" x="116" y="34" width="72" height="52" rx="7" fill="none" stroke="#3F6496" stroke-width="3" style="opacity:0"/><path d="M83 60 H115" stroke="#555555" stroke-width="2.6" marker-end="url(#arr)"/></svg></div></div></div><div class="st" data-n="out" data-s="1"><div class="a" style="left:36px;top:286px;width:400px;height:236px;background:#fff;border:1.5px solid #D5D9DE;border-radius:10px"><div class="a" style="left:14px;top:9px;font:700 15px Sans;color:#555555;white-space:nowrap">Render of the draft</div><div class="a" style="left:10px;top:38px;width:380px;height:190px;"><svg class="o" width="380" height="190.0" viewBox="0 20 200 100" style="display:block"><defs><marker id="aro" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs><rect class="enc" x="16" y="38" width="64" height="44" rx="5" fill="#E4DEF2"/><text x="48" y="66" text-anchor="middle" font-family="Sans" font-weight="700" font-size="13" fill="#2A2A2A">Encoder</text><rect class="dec" x="120" y="58" width="64" height="44" rx="5" fill="#E4DEF2"/><text x="152" y="66" text-anchor="middle" font-family="Sans" font-weight="700" font-size="13" fill="#2A2A2A">Decoder</text><rect class="hl" x="116" y="54" width="72" height="52" rx="7" fill="none" stroke="#3F6496" stroke-width="3" style="opacity:0"/><path d="M83 60 H115" stroke="#555555" stroke-width="2.6" marker-end="url(#aro)"/><rect class="rg1" x="12" y="34" width="72" height="52" rx="7" fill="none" stroke="#B85450" stroke-width="2" stroke-dasharray="5 3"/><rect class="rg2" x="116" y="54" width="72" height="52" rx="7" fill="none" stroke="#B85450" stroke-width="2" stroke-dasharray="5 3"/><rect class="ghost" x="120" y="38" width="64" height="44" rx="5" fill="none" stroke="#3F6496" stroke-width="2" stroke-dasharray="5 3"/><g class="tr1"><rect x="16" y="38" width="64" height="44" rx="5" fill="#D3EBE3" stroke="#3F6496" stroke-width="2" stroke-dasharray="5 3"/><text x="48" y="66" text-anchor="middle" font-family="Sans" font-weight="700" font-size="13" fill="#2A2A2A">Encoder</text></g><g class="tr2"><rect x="120" y="38" width="64" height="44" rx="5" fill="#E4DEF2" stroke="#3F6496" stroke-width="2" stroke-dasharray="5 3"/><text x="152" y="66" text-anchor="middle" font-family="Sans" font-weight="700" font-size="13" fill="#2A2A2A">Decoder</text></g><g transform="translate(48 104)"><g class="tk1"><circle r="9" fill="#EAF4EC" stroke="#4E8A3E" stroke-width="1.6"/><path d="M-4 0.4 L-1.2 3.4 L4.4 -3" fill="none" stroke="#4E8A3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(152 104)"><g class="tk2"><circle r="9" fill="#EAF4EC" stroke="#4E8A3E" stroke-width="1.6"/><path d="M-4 0.4 L-1.2 3.4 L4.4 -3" fill="none" stroke="#4E8A3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg></div><div class="a idr" style="left:10px;top:38px;width:380px;height:190px;overflow:hidden;border-radius:4px"><img src="img/id0.png" style="position:absolute;left:0;top:-38px;width:380px;height:247px"></div><div class="a idt" style="left:18px;top:44px;padding:1px 8px;border-radius:5px;background:rgba(255,255,255,.92);font:700 13px/1.5 Sans;color:#555555">id render: one color per code line</div><div class="a v1" style="left:26px;top:190px;width:150px;text-align:center;white-space:nowrap"><span style="display:inline-block;padding:1px 9px;border-radius:11px;background:#D5E8D4;color:#4E8A3E;font:700 14.5px/1.5 Sans">re-render: LPIPS −.015</span></div><div class="a v2" style="left:224px;top:206px;width:150px;text-align:center;white-space:nowrap"><span style="display:inline-block;padding:1px 9px;border-radius:11px;background:#D5E8D4;color:#4E8A3E;font:700 14.5px/1.5 Sans">re-render: LPIPS −.060</span></div><div class="a w1" style="left:33px;top:165px;width:137px;text-align:center;font:700 16.5px Sans;color:#B85450;white-space:nowrap">wrong color</div><div class="a w2" style="left:230px;top:42px;width:137px;text-align:center;font:700 16.5px Sans;color:#B85450;white-space:nowrap">too low</div><div class="a wk" style="right:12px;top:8px;font:700 14.5px Sans;color:#B85450;white-space:nowrap"><span style="display:inline-block;width:16px;height:11px;border:1.6px dashed #B85450;border-radius:3px;vertical-align:-1px;margin-right:5px"></span>drawn wrong</div></div></div><div class="st" data-n="code" data-s="1"><div class="a" style="left:466px;top:30px;width:400px;height:236px;background:#fff;border:1.5px solid #D5D9DE;border-radius:10px"><div class="a" style="left:14px;top:9px;font:700 15px Sans;color:#555555;white-space:nowrap">The draft: program.svg</div><div class="a mono ln ln1" style="left:8px;top:42px;width:381px;height:32px;line-height:32px;font-size:15.5px;border-radius:5px;white-space:nowrap"><span style="display:inline-block;width:30px;text-align:right;color:#8C8C8C;margin-right:12px">1</span>&lt;rect x="16" … fill=<span class="sw fv" style="display:inline-block;width:13px;height:13px;border-radius:3px;border:1px solid #999;background:#E4DEF2;vertical-align:-2px;margin-right:3px"></span><b class="fx">#E4DEF2</b>/&gt;</div><div class="a mono ln ln2" style="left:8px;top:79px;width:381px;height:32px;line-height:32px;font-size:15.5px;border-radius:5px;white-space:nowrap"><span style="display:inline-block;width:30px;text-align:right;color:#8C8C8C;margin-right:12px">2</span>&lt;text …&gt;Encoder&lt;/text&gt;</div><div class="a mono ln ln3" style="left:8px;top:116px;width:381px;height:32px;line-height:32px;font-size:15.5px;border-radius:5px;white-space:nowrap"><span style="display:inline-block;width:30px;text-align:right;color:#8C8C8C;margin-right:12px">3</span>&lt;rect x="120" y="<b class="yv">58</b>" … /&gt;</div><div class="a mono ln ln4" style="left:8px;top:153px;width:381px;height:32px;line-height:32px;font-size:15.5px;border-radius:5px;white-space:nowrap"><span style="display:inline-block;width:30px;text-align:right;color:#8C8C8C;margin-right:12px">4</span>&lt;text …&gt;Decoder&lt;/text&gt;</div><div class="a mono ln ln5" style="left:8px;top:190px;width:381px;height:32px;line-height:32px;font-size:15.5px;border-radius:5px;white-space:nowrap"><span style="display:inline-block;width:30px;text-align:right;color:#8C8C8C;margin-right:12px">5</span>&lt;path d="M83 60 H115" … /&gt;</div></div></div><div class="st" data-n="err" data-s="1"><div class="a" style="left:466px;top:286px;width:400px;height:236px;background:#fff;border:1.5px solid #D5D9DE;border-radius:10px"><div class="a" style="left:14px;top:9px;font:700 15px Sans;color:#555555;white-space:nowrap">Error to the reference</div><div class="a" style="left:0px;top:78px;width:400px;text-align:center;font-size:22px;color:#555555;font-weight:400;line-height:1.25;white-space:nowrap;">LPIPS</div><div class="a" style="left:0px;top:108px;width:400px;text-align:center;font-size:76px;color:#222222;font-weight:700;line-height:1.25;white-space:nowrap;font-variant-numeric:tabular-nums"><span class="lpv">.082</span></div></div></div><div class="st" data-n="logt" data-s="1"><div class="a" style="left:896px;top:36px;text-align:left;font-size:15px;color:#555555;font-weight:700;line-height:1.25;white-space:nowrap;">Tool calls</div></div><div class="st" data-n="c1" data-s="1"><div class="a" style="left:896px;top:64px;width:348px;height:134px;background:#F4F4F4;border:1.5px solid #C9C9C9;border-radius:9px"><div class="a mono" style="left:12px;top:8px;font-size:16px;font-weight:700;color:#555555;white-space:nowrap">pixel_diff()</div><div class="a" style="right:10px;top:10px;font-size:11.5px;color:#555555;opacity:.75;white-space:nowrap">standard tool</div></div></div><div class="st" data-n="c1o" data-s="1"><div class="a" style="left:896px;top:64px;width:348px;height:134px;"><img class="a" src="img/pixel_diff.png" style="left:12px;top:36px;width:138px;height:90px;border:1px solid #BDBDBD;border-radius:4px;background:#fff"><div class="a mono" style="left:164px;top:50px;text-align:left;font-size:15px;color:#555555;font-weight:400;line-height:1.25;white-space:nowrap;">2 regions differ</div><div class="a" style="left:164px;top:76px;text-align:left;font-size:14px;color:#B85450;font-weight:700;line-height:1.25;white-space:nowrap;">no code line</div><div class="a" style="left:164px;top:97px;text-align:left;font-size:14px;color:#B85450;font-weight:700;line-height:1.25;white-space:nowrap;">no value</div></div></div><div class="st" data-n="c2" data-s="1"><div class="a" style="left:896px;top:212px;width:348px;height:76px;background:#EEF4FC;border:1.5px solid #9FB6D6;border-radius:9px"><div class="a mono" style="left:12px;top:8px;font-size:16px;font-weight:700;color:#3F6496;white-space:nowrap">who_draws(152, 94)</div><div class="a" style="right:10px;top:10px;font-size:11.5px;color:#3F6496;opacity:.75;white-space:nowrap">attribution tool</div></div></div><div class="st" data-n="c2o" data-s="1"><div class="a" style="left:896px;top:212px;width:348px;height:76px;"><div class="a mono" style="left:12px;top:40px;text-align:left;font-size:16px;color:#222222;font-weight:700;line-height:1.25;white-space:nowrap;">→ line 3 &lt;rect&gt;</div></div></div><div class="st" data-n="c3" data-s="1"><div class="a" style="left:896px;top:302px;width:348px;height:76px;background:#EEF4FC;border:1.5px solid #9FB6D6;border-radius:9px"><div class="a mono" style="left:12px;top:8px;font-size:16px;font-weight:700;color:#3F6496;white-space:nowrap">fit(line 3)</div><div class="a" style="right:10px;top:10px;font-size:11.5px;color:#3F6496;opacity:.75;white-space:nowrap">attribution tool</div></div></div><div class="st" data-n="c3o" data-s="1"><div class="a" style="left:896px;top:302px;width:348px;height:76px;"><div class="a mono" style="left:12px;top:40px;text-align:left;font-size:16px;color:#222222;font-weight:700;line-height:1.25;white-space:nowrap;">→ y: 58 → 40</div></div></div><div class="st" data-n="c4" data-s="1"><div class="a" style="left:896px;top:392px;width:348px;height:126px;background:#EEF4FC;border:1.5px solid #9FB6D6;border-radius:9px"><div class="a mono" style="left:12px;top:8px;font-size:16px;font-weight:700;color:#3F6496;white-space:nowrap">findings()</div><div class="a" style="right:10px;top:10px;font-size:11.5px;color:#3F6496;opacity:.75;white-space:nowrap">attribution tool</div></div></div><div class="st" data-n="c4o" data-s="1"><div class="a" style="left:896px;top:392px;width:348px;height:126px;"><div class="a mono" style="left:12px;top:40px;text-align:left;font-size:15.5px;color:#222222;font-weight:700;line-height:1.25;white-space:nowrap;"><span style="color:#4E8A3E;font-weight:700;font-family:Sans">✓</span> line 1  fill → #D3EBE3</div><div class="a mono" style="left:12px;top:68px;text-align:left;font-size:15.5px;color:#222222;font-weight:700;line-height:1.25;white-space:nowrap;"><span style="color:#4E8A3E;font-weight:700;font-family:Sans">✓</span> line 3  y 58 → 40</div><div class="a" style="left:12px;top:98px;text-align:left;font-size:12.5px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">verified fixes first · 2 of 4 findings shown</div></div></div><div class="st" data-n="beam" data-s="1"><svg class="a" style="left:0;top:0" width="1280" height="624" viewBox="0 0 1280 624"><path d="M347.8 464.6 C 424.8 464.6, 382 162, 463 162" fill="none" stroke="#3F6496" stroke-width="2.4" stroke-dasharray="7 5"/><polygon points="472,162 461,156 461,168" fill="#3F6496"/><g class="pick"><circle cx="334.8" cy="464.6" r="11" fill="none" stroke="#fff" stroke-width="5"/><circle cx="334.8" cy="464.6" r="11" fill="none" stroke="#3F6496" stroke-width="3"/><circle cx="334.8" cy="464.6" r="3" fill="#fff" stroke="#3F6496" stroke-width="1.5"/></g></svg></div><div class="st" data-n="pq" data-s="3"><div class="a" style="left:36px;top:0px;width:584px;height:480px;"><svg class="a" style="left:0;top:0" width="584" height="480" viewBox="0 0 584 480"><line x1="64" x2="564" y1="406.5882352941176" y2="406.5882352941176" stroke="#9A9A9A" stroke-width="1.4" stroke-dasharray="6 4"/><line x1="64" x2="564" y1="309.52941176470586" y2="309.52941176470586" stroke="#E9E9E9" stroke-width="1.4" stroke-dasharray="none"/><line x1="64" x2="564" y1="212.47058823529414" y2="212.47058823529414" stroke="#E9E9E9" stroke-width="1.4" stroke-dasharray="none"/><line x1="64" x2="564" y1="115.41176470588235" y2="115.41176470588235" stroke="#E9E9E9" stroke-width="1.4" stroke-dasharray="none"/><line x1="64" x2="564" y1="426" y2="426" stroke="#8C8C8C" stroke-width="1.4"/><line x1="123.47540353376073" x2="123.47540353376073" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><line x1="211.187935324738" x2="211.187935324738" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><line x1="298.9004671157153" x2="298.9004671157153" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><line x1="386.61299890669255" x2="386.61299890669255" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><line x1="474.3255306976698" x2="474.3255306976698" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><line x1="562.0380624886471" x2="562.0380624886471" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><polyline class="cvB" fill="none" stroke="#B4AFA8" stroke-width="4" stroke-linejoin="round" points="87.9,406.6 225.5,364.1 356.9,351.8 502.6,323.1"/><g class="ptB"><circle cx="87.9" cy="406.6" r="12" fill="#B4AFA8" stroke="#fff" stroke-width="2"/><text x="87.9" y="411.1" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">2</text></g><g class="ptB"><circle cx="225.5" cy="364.1" r="12" fill="#B4AFA8" stroke="#fff" stroke-width="2"/><text x="225.5" y="368.6" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">4</text></g><g class="ptB"><circle cx="356.9" cy="351.8" r="12" fill="#B4AFA8" stroke="#fff" stroke-width="2"/><text x="356.9" y="356.3" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">8</text></g><g class="ptB"><circle cx="502.6" cy="323.1" r="12" fill="#B4AFA8" stroke="#fff" stroke-width="2"/><text x="502.6" y="327.6" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">16</text></g><polyline class="cvC" fill="none" stroke="#1F5FAD" stroke-width="5" stroke-linejoin="round" points="127.9,387.8 268.8,297.8 402.6,228.2 536.4,123.8"/><g class="ptC"><circle cx="127.9" cy="387.8" r="12" fill="#1F5FAD" stroke="#fff" stroke-width="2"/><text x="127.9" y="392.3" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">2</text></g><g class="ptC"><circle cx="268.8" cy="297.8" r="12" fill="#1F5FAD" stroke="#fff" stroke-width="2"/><text x="268.8" y="302.3" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">4</text></g><g class="ptC"><circle cx="402.6" cy="228.2" r="12" fill="#1F5FAD" stroke="#fff" stroke-width="2"/><text x="402.6" y="232.7" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">8</text></g><g class="ptC"><circle cx="536.4" cy="123.8" r="12" fill="#1F5FAD" stroke="#fff" stroke-width="2"/><text x="536.4" y="128.3" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">16</text></g><g class="a1"><line x1="485.7" y1="321.3" x2="296.6" y2="300.8" stroke="#222222" stroke-width="2.2" stroke-dasharray="7 5"/><polygon points="285.7,299.7 297.3,294.9 296.0,306.8" fill="#222222"/></g><g class="a2"><line x1="505.5" y1="306.3" x2="531.7" y2="151.4" stroke="#222222" stroke-width="2.2" stroke-dasharray="7 5"/><polygon points="533.5,140.5 537.6,152.4 525.8,150.4" fill="#222222"/></g></svg><div class="a" style="left:70px;top:62px;text-align:left;font-size:22px;color:#222222;font-weight:700;line-height:1.25;white-space:nowrap;">Qwen3.8-27B</div><div class="a" style="left:0px;top:396.5882352941176px;width:56px;text-align:right;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">draft</div><div class="a" style="left:0px;top:299.52941176470586px;width:56px;text-align:right;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">+10%</div><div class="a" style="left:0px;top:202.47058823529414px;width:56px;text-align:right;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">+20%</div><div class="a" style="left:0px;top:105.41176470588235px;width:56px;text-align:right;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">+30%</div><div class="a" style="left:93.47540353376073px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">8k</div><div class="a" style="left:181.187935324738px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">16k</div><div class="a" style="left:268.9004671157153px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">32k</div><div class="a" style="left:356.61299890669255px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">64k</div><div class="a" style="left:444.3255306976698px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">128k</div><div class="a" style="left:532.0380624886471px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">256k</div><div class="a l1" style="left:42.79246769341057px;top:251.83212912722797px;width:220px;text-align:right;font:700 19px Sans;color:#222222;white-space:nowrap"><span style="background:rgba(255,255,255,.85);padding:1px 4px;border-radius:4px">84% fewer tokens</span></div><div class="a l2" style="left:266.63135284819055px;top:277.0921144630927px;width:220px;text-align:right;font:700 19px Sans;color:#222222;white-space:nowrap"><span style="background:rgba(255,255,255,.85);padding:1px 4px;border-radius:4px">22% better LPIPS</span></div><div class="a" style="left:64px;top:460px;width:500px;text-align:center;font-size:15px;color:#555555;font-weight:400;line-height:1.25;white-space:nowrap;">tokens per image (log scale)</div></div></div><div class="st" data-n="ps" data-s="3"><div class="a" style="left:664px;top:0px;width:584px;height:480px;"><svg class="a" style="left:0;top:0" width="584" height="480" viewBox="0 0 584 480"><line x1="64" x2="564" y1="426.0" y2="426.0" stroke="#E9E9E9" stroke-width="1.4" stroke-dasharray="none"/><line x1="64" x2="564" y1="361.29411764705884" y2="361.29411764705884" stroke="#E9E9E9" stroke-width="1.4" stroke-dasharray="none"/><line x1="64" x2="564" y1="296.5882352941176" y2="296.5882352941176" stroke="#9A9A9A" stroke-width="1.4" stroke-dasharray="6 4"/><line x1="64" x2="564" y1="231.88235294117646" y2="231.88235294117646" stroke="#E9E9E9" stroke-width="1.4" stroke-dasharray="none"/><line x1="64" x2="564" y1="167.1764705882353" y2="167.1764705882353" stroke="#E9E9E9" stroke-width="1.4" stroke-dasharray="none"/><line x1="64" x2="564" y1="102.47058823529412" y2="102.47058823529412" stroke="#E9E9E9" stroke-width="1.4" stroke-dasharray="none"/><line x1="64" x2="564" y1="426" y2="426" stroke="#8C8C8C" stroke-width="1.4"/><line x1="109.66551784772952" x2="109.66551784772952" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><line x1="219.6929682036046" x2="219.6929682036046" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><line x1="329.72041855947975" x2="329.72041855947975" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><line x1="439.7478689153548" x2="439.7478689153548" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><line x1="549.7753192712298" x2="549.7753192712298" y1="426" y2="432" stroke="#8C8C8C" stroke-width="1.4"/><polyline class="cvB" fill="none" stroke="#B4AFA8" stroke-width="4" stroke-linejoin="round" points="110.4,410.3 230.6,375.6 328.3,339.8 348.7,216.0"/><g class="ptB"><circle cx="110.4" cy="410.3" r="12" fill="#B4AFA8" stroke="#fff" stroke-width="2"/><text x="110.4" y="414.8" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">2</text></g><g class="ptB"><circle cx="230.6" cy="375.6" r="12" fill="#B4AFA8" stroke="#fff" stroke-width="2"/><text x="230.6" y="380.1" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">4</text></g><g class="ptB"><circle cx="328.3" cy="339.8" r="12" fill="#B4AFA8" stroke="#fff" stroke-width="2"/><text x="328.3" y="344.3" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">8</text></g><g class="ptB"><circle cx="348.7" cy="216.0" r="12" fill="#B4AFA8" stroke="#fff" stroke-width="2"/><text x="348.7" y="220.5" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">16</text></g><polyline class="cvC" fill="none" stroke="#1F5FAD" stroke-width="5" stroke-linejoin="round" points="160.3,387.6 307.1,225.9 380.2,121.9 460.8,117.9"/><g class="ptC"><circle cx="160.3" cy="387.6" r="12" fill="#1F5FAD" stroke="#fff" stroke-width="2"/><text x="160.3" y="392.1" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">2</text></g><g class="ptC"><circle cx="307.1" cy="225.9" r="12" fill="#1F5FAD" stroke="#fff" stroke-width="2"/><text x="307.1" y="230.4" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">4</text></g><g class="ptC"><circle cx="380.2" cy="121.9" r="12" fill="#1F5FAD" stroke="#fff" stroke-width="2"/><text x="380.2" y="126.4" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">8</text></g><g class="ptC"><circle cx="460.8" cy="117.9" r="12" fill="#1F5FAD" stroke="#fff" stroke-width="2"/><text x="460.8" y="122.4" text-anchor="middle" font-family="Sans" font-size="12.5" font-weight="700" fill="#fff">16</text></g><g class="a1"><line x1="332.2" y1="220.0" x2="334.4" y2="219.4" stroke="#222222" stroke-width="2.2" stroke-dasharray="7 5"/><polygon points="323.7,222.0 333.0,213.6 335.8,225.3" fill="#222222"/></g><g class="a2"><line x1="361.5" y1="204.8" x2="439.8" y2="136.4" stroke="#222222" stroke-width="2.2" stroke-dasharray="7 5"/><polygon points="448.0,129.1 443.7,140.9 435.8,131.8" fill="#222222"/></g></svg><div class="a" style="left:70px;top:62px;text-align:left;font-size:22px;color:#222222;font-weight:700;line-height:1.25;white-space:nowrap;">Claude Sonnet 5.5</div><div class="a" style="left:0px;top:416.0px;width:56px;text-align:right;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">−20%</div><div class="a" style="left:0px;top:351.29411764705884px;width:56px;text-align:right;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">−10%</div><div class="a" style="left:0px;top:286.5882352941176px;width:56px;text-align:right;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">draft</div><div class="a" style="left:0px;top:221.88235294117646px;width:56px;text-align:right;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">+10%</div><div class="a" style="left:0px;top:157.1764705882353px;width:56px;text-align:right;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">+20%</div><div class="a" style="left:0px;top:92.47058823529412px;width:56px;text-align:right;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">+30%</div><div class="a" style="left:79.66551784772952px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">8k</div><div class="a" style="left:189.6929682036046px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">16k</div><div class="a" style="left:299.72041855947975px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">32k</div><div class="a" style="left:409.7478689153548px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">64k</div><div class="a" style="left:519.7753192712298px;top:435px;width:60px;text-align:center;font-size:15px;color:#8C8C8C;font-weight:400;line-height:1.25;white-space:nowrap;">128k</div><div class="a l1" style="left:366.71475678656657px;top:218.00524667390278px;width:220px;text-align:left;font:700 19px Sans;color:#222222;white-space:nowrap"><span style="background:rgba(255,255,255,.85);padding:1px 4px;border-radius:4px">23% fewer tokens</span></div><div class="a l2" style="left:428.77149502252473px;top:164.96663961530157px;width:220px;text-align:left;font:700 19px Sans;color:#222222;white-space:nowrap"><span style="background:rgba(255,255,255,.85);padding:1px 4px;border-radius:4px">17% better LPIPS</span></div><div class="a" style="left:64px;top:460px;width:500px;text-align:center;font-size:15px;color:#555555;font-weight:400;line-height:1.25;white-space:nowrap;">tokens per image (log scale)</div></div></div><div class="st" data-n="pleg" data-s="3"><div class="a" style="left:36px;top:0px;width:1208px;height:40px;"><div class="a" style="left:0px;top:6px;width:1208px;text-align:center;font-size:18px;color:#222222;font-weight:400;line-height:1.25;white-space:nowrap;"><svg width="46" height="18" viewBox="0 0 46 18" style="vertical-align:-3px;margin-right:6px"><line x1="2" x2="44" y1="9" y2="9" stroke="#B4AFA8" stroke-width="4"/><circle cx="23" cy="9" r="7" fill="#B4AFA8" stroke="#fff" stroke-width="1.5"/></svg><span style="color:#555555;font-weight:400;margin-right:34px">Claude Code</span><svg width="46" height="18" viewBox="0 0 46 18" style="vertical-align:-3px;margin-right:6px"><line x1="2" x2="44" y1="9" y2="9" stroke="#1F5FAD" stroke-width="4"/><circle cx="23" cy="9" r="7" fill="#1F5FAD" stroke="#fff" stroke-width="1.5"/></svg><span style="color:#1F5FAD;font-weight:700;margin-right:34px">+ attribution tools</span><span style="display:inline-block;width:22px;height:22px;border-radius:50%;background:#8C8C8C;color:#fff;font:700 13px/22px Sans;text-align:center;margin-right:6px;vertical-align:1px">K</span><span style="color:#555555">turn budget</span><span style="color:#8C8C8C;margin-left:34px">LPIPS gain over the draft, 100 VFIG-Bench images</span></div></div></div></div><div id="cap"><span></span></div><div id="card"><h1></h1><p></p></div><script>const DATA = {};
+/* Attribution tools for a coding agent. Scene 1: a toy draft with two errors, its code and the tool calls (real outputs).
+   Scene 2: the results on 100 figures, drawn curve by curve. */
+window.CLIP = function (A) {
+  A.cam('A', [0, 36, 1]); A.camTo('A', 0);
+  const mono = s => `<span class="mono" style="font-size:.92em">${s}</span>`;
+  const q = (n, sel) => A.$(n, sel)[0], kids = n => [...A.n(n).firstElementChild.children];
+  const ACC_L = '#DAE8FC', GOOD = '#2E7D3A';
+  // ---------- scene 1
+  const rg1 = q('out', '.rg1'), rg2 = q('out', '.rg2'), ghost = q('out', '.ghost'), pick = q('beam', '.pick'), tk1 = q('out', '.tk1'), tk2 = q('out', '.tk2');
+  const idr = q('out', '.idr'), idt = q('out', '.idt'), w1 = q('out', '.w1'), w2 = q('out', '.w2'), wk = q('out', '.wk');
+  const L = [1, 2, 3, 4, 5].map(k => q('code', '.ln' + k)), l1 = L[0], l3 = L[2];
+  A.say('A coding agent gets a reference image.');
+  A.add('ref', 'fade', .6); A.settle(.9);
+  A.say('It writes a draft program and renders it.');
+  A.add('code', 'fade', .6); A.wait(1.1); A.add('out', 'fade', .6); A.settle(1.2);
+  A.say('The render has two errors: a wrong color and a box that sits too low.');
+  A.add(wk, 'fade', .4); A.add(rg1, 'pop', .5); A.wait(.3); A.add(w1, 'fade', .4); A.wait(1.0); A.add(rg2, 'pop', .5); A.wait(.3); A.add(w2, 'fade', .4); A.wait(.9);
+  A.add('err', 'fade', .6); A.settle(1.4);
+  A.say('A standard tool shows where the pixels differ.');
+  A.add('logt', 'fade'); A.add('c1', 'pop', .5); A.wait(.8); const o1 = kids('c1o'); A.add([o1[0], o1[1]], 'fade', .5); A.add('c1o', 'show', .01); A.settle(1.2);
+  A.say('But not which line to change, or to what value.');
+  A.add(o1[2], 'pop', .4); A.wait(.6); A.add(o1[3], 'pop', .4); A.settle(1.5);
+  // who_draws: point at a pixel, read its color in the id render, land on the code line
+  A.say(`${mono('who_draws')}: point at a pixel of the render.`);
+  A.add('c2', 'pop', .5); A.wait(.7); A.add(pick, 'pop', .5); A.settle(1.0);
+  A.say('The id render gives every code line its own color.');
+  A.add(idr, 'fade', .7); A.add(idt, 'fade', .7); A.settle(1.6);
+  A.say('So the pixel names the line that drew it: line 3.');
+  const bp = q('beam', 'path'), ba = q('beam', 'polygon');   // taken before draw() adds its mask path
+  A.draw(bp, 1.1); A.wait(1.02); A.add(ba, 'pop', .3);
+  A.tween(l3, 'backgroundColor', '#ffffff', ACC_L, .4); A.wait(.5); A.add('c2o', 'wipe', .6, {dir: 'r'}); A.settle(1.6);
+  A.off([idr, idt]); A.wait(.5);
+  // fit: the element is tried at other positions until it matches the reference
+  A.say(`${mono('fit')}: move that element until it matches the reference.`);
+  A.add('c3', 'pop', .5); A.wait(.7); A.add(ghost, 'fade', .4);
+  const tf = A.t + .5; A.hook(now => { ghost.setAttribute('y', 58 - 20 * A.ease(A.clamp((now - tf) / 1.4))); }, tf + 1.4);
+  A.t = tf + 1.6; A.add('c3o', 'wipe', .6, {dir: 'r'}); A.settle(1.6);
+  // findings: no input from the agent. It finds the wrong elements itself, tries each fix on a copy of the program and
+  // keeps the fix only if the re-render is better (the two dLPIPS values are the tool's own)
+  A.say(`${mono('findings')}: no pixel or line to pick. It finds the wrong elements by itself.`);
+  A.add('c4', 'pop', .5); A.off([pick, bp, ba, ghost]); A.tween(l3, 'backgroundColor', ACC_L, '#ffffff', .3); A.wait(.9);
+  A.bump(rg1); A.wait(.6); A.bump(rg2); A.settle(1.4);
+  A.say('It tries each fix on a copy, and keeps it only if the new render is closer.');
+  const o4 = kids('c4o'), tr = [q('out', '.tr1'), q('out', '.tr2')], vv = [q('out', '.v1'), q('out', '.v2')]; A.add('c4o', 'show', .01);
+  [[0, l1], [1, l3]].forEach(([k, ln]) => {
+    A.add(tr[k], 'fade', .5); A.wait(1.0); A.add(vv[k], 'pop', .4); A.wait(.9);
+    A.tween(ln, 'backgroundColor', '#ffffff', ACC_L, .4); A.add(o4[k], 'fade', .5); A.wait(1.1); A.off(tr[k]); A.wait(.5);
+  });
+  A.add(o4[2], 'fade', .5); A.settle(1.6); A.off(vv); A.wait(.4);
+  A.say('The agent edits two values, and both errors are gone.');
+  const t3 = A.t + .5, t1 = t3 + 2.0, tl = t1 + 1.6;
+  const yv = q('code', '.yv'), fx = q('code', '.fx'), fv = q('code', '.fv'), dec = q('out', '.dec'), enc = q('out', '.enc'), lpv = q('err', '.lpv');
+  A.hook(now => {
+    const a3 = A.ease(A.clamp((now - t3) / 1.1)), a1 = A.ease(A.clamp((now - t1) / 1.0)), al = A.ease(A.clamp((now - tl) / .9));
+    const y = 58 - 18 * a3; yv.textContent = Math.round(y); yv.style.color = a3 > 0 ? (a3 < 1 ? '#B8860B' : GOOD) : '';
+    dec.setAttribute('y', y); rg2.setAttribute('y', y - 4);
+    const c = A.mix('#E4DEF2', '#D3EBE3', a1); enc.setAttribute('fill', c); fv.style.background = c;
+    fx.textContent = a1 > .5 ? '#D3EBE3' : '#E4DEF2'; fx.style.color = a1 > 0 ? (a1 < 1 ? '#B8860B' : GOOD) : '';
+    lpv.textContent = '.' + String(Math.round(82 - 75 * al)).padStart(3, '0'); lpv.style.color = al >= 1 ? GOOD : '';
+  }, tl + .9);
+  A.t = t3 + .9; A.off([rg2, w2]); A.t = t3 + 1.2; A.add(tk2, 'pop', .45);
+  A.t = t1 + .8; A.off([rg1, w1, wk]); A.t = t1 + 1.1; A.add(tk1, 'pop', .45);
+  A.t = tl + .9; A.settle(1.4);
+  // ---------- scene 2
+  const S1 = ['ref', 'out', 'code', 'err', 'logt', 'c1', 'c1o', 'c2', 'c2o', 'c3', 'c3o', 'c4', 'c4o'];
+  A.off(S1); A.wait(.5);
+
+  A.say('On 100 figures, the tools help at every turn budget.');
+  A.add('pleg', 'fade'); A.add(['pq', 'ps'], 'show', .01);
+  function curves(n, fast) {
+    for (const c of ['B', 'C']) {
+      const pts = A.$(n, '.pt' + c), d = fast ? .7 : 1.1;
+      A.draw(q(n, '.cv' + c), d); pts.forEach((p, k) => { const t0 = A.t; A.t = t0 + d * k / 3; A.add(p, 'pop', .3); A.t = t0; });
+      A.wait(d + .3);
+    }
+  }
+  function call(n, k) { A.add(q(n, '.a' + k), 'fade', .5); A.wait(.4); A.add(q(n, '.l' + k), 'pop', .45); }
+  const rest = n => { const svg = q(n, 'svg'); return [...A.n(n).firstElementChild.children].filter(e => e !== svg && !/\bl[12]\b/.test(e.className)).concat([...svg.children].filter(e => /line/.test(e.tagName) && !e.closest('g'))); };
+  const tq = A.t; A.add(rest('pq'), 'fade', .5); A.wait(.5); curves('pq'); A.settle(.6);
+  A.say('Qwen3.8-27B: 4 turns with the tools beat 16 turns without, at 84% fewer tokens.');
+  call('pq', 1); A.settle(1.4); call('pq', 2); A.wait(1.2);
+  A.say('Claude Sonnet 5.5, a frontier model, still gets 17% better LPIPS.');
+  A.add(rest('ps'), 'fade', .5); A.wait(.5); curves('ps', true); call('ps', 2); A.wait(.8); call('ps', 1); A.settle(2.4);
+  return {capLift: 30, title: 'Attribution Tools for Coding Agents', sub: 'Which line drew this pixel, and how should it change?'};
+};
+
+/* Shared engine of the short clips (structure credit, agent tools). A clip is one or more paper figures placed on a
+   canvas (build_clip.py); their own elements are revealed step by step with a moving camera and one caption per step.
+   Every frame is a pure function of time, so the same file plays on the project page and is captured for the mp4.
+   A clip script is a function CLIP(A) that fills the timeline through A. */
+document.fonts.ready.then(function () {
+  'use strict';
+  const VIDEO = location.search.includes('video'), PX = 4 / 3;
+  const cam = document.getElementById('cam'), capEl = document.querySelector('#cap span'), card = document.getElementById('card');
+  const W = [...document.querySelectorAll('.st')];
+  const NS = 'http://www.w3.org/2000/svg';
+  const clamp = v => Math.max(0, Math.min(1, v)), ease = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2,
+    out = p => 1 - Math.pow(1 - p, 3), back = p => { const c = 1.70158; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
+  const hex = c => { const m = c.match(/[\d.]+/g).map(Number); return '#' + m.slice(0, 3).map(v => Math.round(v).toString(16).padStart(2, '0')).join(''); };
+  const mix = (a, b, q) => '#' + [1, 3, 5].map(k => Math.round(parseInt(a.substr(k, 2), 16) * (1 - q) + parseInt(b.substr(k, 2), 16) * q).toString(16).padStart(2, '0')).join('');
+
+  const cr = cam.getBoundingClientRect();
+  function bbox(node) {
+    let a = [1e9, 1e9, -1e9, -1e9];
+    const kids = node.matches('.st') ? [...node.querySelectorAll('*')] : [node];
+    for (const k of kids) { const r = k.getBoundingClientRect(); if (!r.width && !r.height) continue; a = [Math.min(a[0], r.left - cr.left), Math.min(a[1], r.top - cr.top), Math.max(a[2], r.right - cr.left), Math.max(a[3], r.bottom - cr.top)]; }
+    return a;
+  }
+  const NAMED = {}; W.forEach(w => { if (w.dataset.n) NAMED[w.dataset.n] = w; });
+  const T = new Map();   // node -> {node, wrap, bb, key, bumps}
+  function tgt(x) {
+    const node = typeof x === 'number' ? W[x] : (typeof x === 'string' ? NAMED[x] : x);
+    if (!node) throw new Error('no element ' + x);
+    if (!T.has(node)) {
+      const wrap = node.classList.contains('st');
+      T.set(node, {node, wrap, bb: bbox(node), key: null, bumps: []});
+      if (!wrap) node.closest('.st').dataset.sub = 1;
+    }
+    return T.get(node);
+  }
+  let t = VIDEO ? 2.9 : 1.5;   // the page opens on a short title card, then the scene builds from empty
+  const cams = [], caps = [], draws = [], tweens = [], hooks = [], ends = [];
+  const CAM = {};
+  const A = {
+    W, PX, VIDEO, mix, clamp, ease, out, back,
+    get t() { return t; }, set t(v) { t = v; },
+    q: (i, sel) => [...W[i].querySelectorAll(sel)],
+    find: s => W.findIndex(w => w.textContent.includes(s)),
+    add(x, kind, d = .45, o = {}) { for (const j of [].concat(x)) tgt(j).key = Object.assign({t, d, kind}, o); },
+    bump(x) { tgt(x).bumps.push(t); },
+    off(x) { for (const j of [].concat(x)) tgt(j).key.off = t; },
+    n: s => NAMED[s], $: (s, sel) => [...NAMED[s].querySelectorAll(sel)],
+    wait(s) { t += s; },
+    cam(k, v) { CAM[k] = v; },
+    camTo(k, d = 1.3) { cams.push({t, d, k}); },
+    // the camera that shows the box (x, y, w, h in pt) as large as the 1280 x 624 stage allows
+    view(x, y, w, h, m = 20) { const s = Math.min((1280 - 2 * m) / (w * PX), (624 - 2 * m) / (h * PX)); return [640 - (x + w / 2) * PX * s, 312 - (y + h / 2) * PX * s, s]; },
+    say(s) { caps.push({t, s}); capT = t; capW = s.replace(/<[^>]+>/g, '').split(' ').length; t += .45; },
+    settle(x = .8) { t = Math.max(t + x, capT + 1.5 + .23 * capW); },
+    // a stroke (line, polyline or path inside an svg) drawn along its length; dashes stay dashed
+    draw(node, d) {
+      const svg = node.closest('svg'), id = 'm' + draws.length;
+      let dd = node.getAttribute('d');
+      if (node.tagName === 'line') dd = `M${node.getAttribute('x1')} ${node.getAttribute('y1')} L${node.getAttribute('x2')} ${node.getAttribute('y2')}`;
+      if (node.tagName === 'polyline') dd = 'M' + node.getAttribute('points').trim().split(/\s+/).join(' L');
+      const mask = mk('mask', {id, maskUnits: 'userSpaceOnUse', x: -50, y: -50, width: 3000, height: 3000});
+      const mp = mk('path', {d: dd, fill: 'none', stroke: '#fff', 'stroke-width': 9, 'stroke-linecap': 'butt'});
+      mask.appendChild(mp); svg.insertBefore(mask, svg.firstChild); node.setAttribute('mask', `url(#${id})`);
+      const len = mp.getTotalLength(); mp.setAttribute('stroke-dasharray', len); mp.setAttribute('stroke-dashoffset', len);
+      draws.push({t, d, m: mp, len}); tgt(node).key = {t, d: .01, kind: 'show'};
+      return {len, at: q => mp.getPointAtLength(len * q)};
+    },
+    // a style property that changes from one color to another
+    tween(node, prop, from, to, d = .5) { tweens.push({node, prop, from, to, t, d, later: tweens.some(o => o.node === node && o.prop === prop)}); ends.push(t + d); },
+    hook(f, end) { hooks.push(f); if (end) ends.push(end); },
+    rest(i, kind = 'fade', d = .45, o = {}) { for (const n of W[i].querySelectorAll('svg > *')) if (!T.has(n) && !/^(defs|mask)$/.test(n.tagName)) tgt(n).key = Object.assign({t, d, kind}, o); },
+    mk, el(html, parent) { const e = document.createElement('div'); e.className = 'a'; e.innerHTML = html; (parent || cam).appendChild(e); return e; },
+  };
+  let capT = 0, capW = 0;
+  function mk(tag, at) { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); return e; }
+
+  const META = window.CLIP(A) || {};
+  const T_END = t;
+  if (VIDEO) t += 3.0; else if (CAM.F) { cams.push({t, d: .7, k: 'F'}); caps.push({t, s: ''}); t += .75; } else t += .4;
+  const DUR = t, T0 = 0;
+  if (META.capLift) capEl.parentNode.style.bottom = META.capLift + 'px';   // the caption sits right under a short scene
+  if (!VIDEO) { card.querySelector('h1').textContent = META.title; card.querySelector('p').textContent = META.sub; }
+  for (const g of T.values()) if (!g.key) throw new Error('target without keyframe');
+  W.forEach((w, i) => { if (!T.has(w) && !w.dataset.sub) throw new Error('element not in timeline: ' + i); if (!T.has(w)) w.style.opacity = 1; });
+
+  function apply(g, now) {
+    const k = g.key, raw = (now - k.t) / k.d, p = clamp(raw), s = g.node.style, [x0, y0, x1, y1] = g.bb;
+    let op = 1, tr = '', clip = '';
+    if (raw <= 0) op = 0;
+    else if (k.kind === 'fade') op = out(p);
+    else if (k.kind === 'pop') { op = clamp(p * 2.5); tr = `scale(${.55 + .45 * back(p)})`; }
+    else if (k.kind === 'slide') { op = out(p); const e = 1 - out(p); tr = `translate(${k.dx * e}px,${k.dy * e}px)`; }
+    else if (k.kind === 'wipe') {
+      const e = ease(p), m = 4, a = [x0 - m, y0 - m, x1 + m, y1 + m];
+      if (k.dir === 'r') a[2] = a[0] + (a[2] - a[0]) * e; else a[3] = a[1] + (a[3] - a[1]) * e;
+      clip = `polygon(${a[0]}px ${a[1]}px,${a[2]}px ${a[1]}px,${a[2]}px ${a[3]}px,${a[0]}px ${a[3]}px)`;
+    }
+    if (k.off != null) op *= 1 - clamp((now - k.off) / .4);
+    let b = 1; for (const bt of g.bumps) { const q = (now - bt) / .45; if (q > 0 && q < 1) b = 1 + .4 * Math.sin(Math.PI * q); }
+    if (b !== 1) tr += ` scale(${b})`;
+    s.opacity = op;
+    if (g.wrap) { s.transformOrigin = `${(x0 + x1) / 2}px ${(y0 + y1) / 2}px`; s.transform = tr || 'none'; s.clipPath = clip || 'none'; }
+    else { s.transformBox = 'fill-box'; s.transformOrigin = 'center'; s.transform = tr || 'none'; }
+  }
+  function render(now) {
+    for (const g of T.values()) apply(g, now);
+    let i = 0; while (i + 1 < cams.length && cams[i + 1].t <= now) i++;
+    const c = cams[i], to = CAM[c.k], from = i ? CAM[cams[i - 1].k] : to, e = c.d ? ease(clamp((now - c.t) / c.d)) : 1, v = from.map((f, j) => f + (to[j] - f) * e);
+    cam.style.transform = `translate(${v[0]}px,${v[1]}px) scale(${v[2]})`;
+    let j = -1; while (j + 1 < caps.length && caps[j + 1].t <= now) j++;
+    const cur = j >= 0 ? caps[j] : null, nx = caps[j + 1];
+    if (capEl._s !== (cur ? cur.s : '')) { capEl._s = cur ? cur.s : ''; capEl.innerHTML = capEl._s; }
+    capEl.parentNode.style.visibility = cur && cur.s ? 'visible' : 'hidden';   // the bar must not cover the static figure at the end
+    capEl.style.opacity = cur ? Math.min(clamp((now - cur.t) / .3), nx ? clamp((nx.t - now) / .2) : 1) : 0;
+    for (const dr of draws) dr.m.setAttribute('stroke-dashoffset', dr.len * (1 - ease(clamp((now - dr.t) / dr.d))));
+    for (const w of tweens) if (!w.later || now >= w.t) w.node.style[w.prop] = mix(w.from, w.to, ease(clamp((now - w.t) / w.d)));
+    for (const h of hooks) h(now, T_END);
+    if (!VIDEO) card.style.opacity = 1 - clamp((now - .9) / .5);
+    if (VIDEO) {
+      const endc = now > T_END;
+      card.querySelector('h1').textContent = endc ? 'Who Drew That Pixel?' : META.title;
+      card.querySelector('p').textContent = endc ? 'Paper, code and models: render-attribution.github.io' : META.sub;
+      card.style.opacity = endc ? clamp((now - T_END) / .6) : 1 - clamp((now - 2.2) / .6);
+    }
+  }
+  // ---- player (the same interface as the teaser)
+  let now = T0, playing = false, last = 0, rate = 1;
+  const F = CAM.F || [0, 0, 1], fh = +document.body.dataset.fh || 0;
+  const TZ = window.TZ = {dur: DUR, onstate: null, caps, endPad: 100 * (fh * PX * F[2] + 2 * F[1]) / 1280,
+    ends: [...T.values()].map(g => g.key.t + g.key.d).concat(draws.map(d => d.t + d.d), ends),
+    seek(v) { now = Math.max(T0, Math.min(DUR, v)); render(now); emit(); },
+    play() { if (now >= DUR) now = T0; if (!playing) { playing = true; last = performance.now(); requestAnimationFrame(tick); } emit(); },
+    pause() { playing = false; emit(); },
+    get t() { return now; }, get rate() { return rate; }, set rate(v) { rate = v; emit(); }, get playing() { return playing; }, get done() { return now >= DUR; }};
+  function emit() { if (TZ.onstate) TZ.onstate(); }
+  function tick(ts) { if (!playing) return; now = Math.min(DUR, now + rate * (ts - last) / 1000); last = ts; render(now); if (now >= DUR) playing = false; emit(); if (playing) requestAnimationFrame(tick); }
+  if (location.search.includes('end')) now = DUR;
+  render(now); window.TZready = true;
+});
+</script></body></html>
