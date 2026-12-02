@@ -1,0 +1,238 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: Sans; src: url(../../teaser/fonts/LiberationSans-Regular.ttf); font-weight: 400; }
+@font-face { font-family: Sans; src: url(../../teaser/fonts/LiberationSans-Bold.ttf); font-weight: 700 900; }
+@font-face { font-family: Sans; src: url(../../teaser/fonts/LiberationSans-Italic.ttf); font-weight: 400; font-style: italic; }
+@font-face { font-family: MathIt; src: url(../../teaser/fonts/TeXGyreTermesX-Italic.otf); font-style: normal; }   
+@font-face { font-family: Mono; src: url(../../teaser/fonts/JetBrainsMono-Regular.ttf); font-weight: 400; }
+@font-face { font-family: Mono; src: url(../../teaser/fonts/JetBrainsMono-Bold.ttf); font-weight: 700; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: #fff; }
+body { position: relative; font-family: Sans; font-kerning: normal; text-rendering: optimizeLegibility; color: #222222; font-size: 7pt; line-height: 1.2; -webkit-font-smoothing: antialiased; }
+.a { position: absolute; }
+.mono { font-family: Mono; letter-spacing: -.02em; }
+.lab { font-size: 6.8pt; color: #555555; }
+.hd { font-size: 7pt; font-weight: 800; color: #222222; }
+.sc { font-size: 7.4pt; color: #222222; text-align: center; }
+.ttl { font-size: 8pt; font-weight: 800; }
+.sub { font-size: 6.8pt; color: #555555; }
+.cap { font-size: 6.8pt; color: #555555; }
+m { font-family: MathIt; font-size: 1.12em; font-weight: 400; }   
+svg { overflow: visible; }
+
+html,body{width:1280px!important;height:720px!important;overflow:hidden;background:#fff}
+#cam{position:absolute;left:0;top:0;width:1280px;height:624px;transform-origin:0 0}
+.st{opacity:0}
+#cap{position:absolute;left:0;right:0;bottom:0;height:96px;display:flex;align-items:center;justify-content:center;text-align:center;
+  font:500 29px/1.25 Sans;color:#1f2328;background:#fff;padding:0 40px;z-index:5}
+#card{position:absolute;inset:0;background:#fff;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0;pointer-events:none}
+#card h1{font:700 56px/1.15 Sans;color:#1f2328} #card p{font:400 25px/1.4 Sans;color:#4a525c;margin-top:20px;max-width:1000px}
+b{font-weight:700}
+</style></head><body><div id="cam"><div class="st" data-n="steps" data-s="1"><div class="a" style="left:36px;top:14px;width:1208px;height:36px;"><div class="a stp" style="left:0px;top:0;width:290px;height:36px;border-radius:18px;background:#F1F3F5;color:#8C8C8C;font:700 17px/36px Sans;text-align:center"><span style="opacity:.7;margin-right:8px">1</span>Trace</div><div class="a stp" style="left:306px;top:0;width:290px;height:36px;border-radius:18px;background:#F1F3F5;color:#8C8C8C;font:700 17px/36px Sans;text-align:center"><span style="opacity:.7;margin-right:8px">2</span>Match</div><div class="a stp" style="left:612px;top:0;width:290px;height:36px;border-radius:18px;background:#F1F3F5;color:#8C8C8C;font:700 17px/36px Sans;text-align:center"><span style="opacity:.7;margin-right:8px">3</span>Score</div><div class="a stp" style="left:918px;top:0;width:290px;height:36px;border-radius:18px;background:#F1F3F5;color:#8C8C8C;font:700 17px/36px Sans;text-align:center"><span style="opacity:.7;margin-right:8px">4</span>Credit</div></div></div><div class="st" data-n="pics" data-s="1"><div class="a" style="left:36px;top:62px;width:380px;height:450px;background:#fff;border:1.5px solid #D5D9DE;border-radius:10px"><div class="a" style="left:12px;top:12px;width:356px;height:178.0px;outline:1px solid #D5D9DE"><div class="a " style="left:0;top:0;width:356px;height:178.0px;overflow:hidden"><img src="img/ref.png" style="position:absolute;left:0;top:-35.6px;width:356px;height:231.4px"></div><div class="a" style="left:6px;top:6px;padding:1px 8px;border-radius:5px;background:rgba(255,255,255,.92);font:700 14px/1.5 Sans;color:#555555;white-space:nowrap;z-index:2">Reference</div></div><div class="a" style="left:12px;top:210px;width:356px;height:178.0px;outline:1px solid #D5D9DE"><div class="a " style="left:0;top:0;width:356px;height:178.0px;overflow:hidden"><img src="img/out0.png" style="position:absolute;left:0;top:-35.6px;width:356px;height:231.4px"></div><div class="a idr" style="left:0;top:0;width:356px;height:178.0px;overflow:hidden"><img src="img/id0.png" style="position:absolute;left:0;top:-35.6px;width:356px;height:231.4px"></div><div class="a" style="left:6px;top:6px;padding:1px 8px;border-radius:5px;background:rgba(255,255,255,.92);font:700 14px/1.5 Sans;color:#555555;white-space:nowrap;z-index:2">Program 1</div></div><div class="a tag t1" style="left:14px;top:404px;font:700 14px Sans;color:#B85450;white-space:nowrap">Encoder box: wrong color</div><div class="a tag t2" style="left:212px;top:404px;font:700 14px Sans;color:#B85450;white-space:nowrap">Decoder box: too low</div></div></div><div class="st" data-n="links" data-s="1"><svg class="a" style="left:0;top:0" width="1280" height="624" viewBox="0 0 1280 624"><g class="lk"><path d="M90.3 176.1 C68.3 225.7 71.9 268.1 93.9 317.7" fill="none" stroke="#F0A43A" stroke-width="3"/><circle cx="90.3" cy="176.1" r="5" fill="#F0A43A" stroke="#fff" stroke-width="1.5"/><circle cx="93.9" cy="317.7" r="5" fill="#F0A43A" stroke="#fff" stroke-width="1.5"/></g><g class="lk"><path d="M134.5 158.3 C122.5 222.3 122.5 277.1 134.5 341.1" fill="none" stroke="#5B2A86" stroke-width="3"/><circle cx="134.5" cy="158.3" r="5" fill="#5B2A86" stroke="#fff" stroke-width="1.5"/><circle cx="134.5" cy="341.1" r="5" fill="#5B2A86" stroke="#fff" stroke-width="1.5"/></g><g class="lk"><path d="M360.1 176.1 C382.1 258.5 382.1 329.0 360.1 411.4" fill="none" stroke="#4BB4C8" stroke-width="3"/><circle cx="360.1" cy="176.1" r="5" fill="#4BB4C8" stroke="#fff" stroke-width="1.5"/><circle cx="360.1" cy="411.4" r="5" fill="#4BB4C8" stroke="#fff" stroke-width="1.5"/></g><g class="lk"><path d="M319.5 158.3 C331.5 221.8 330.8 276.2 318.8 339.7" fill="none" stroke="#14532D" stroke-width="3"/><circle cx="319.5" cy="158.3" r="5" fill="#14532D" stroke="#fff" stroke-width="1.5"/><circle cx="318.8" cy="339.7" r="5" fill="#14532D" stroke="#fff" stroke-width="1.5"/></g><g class="lk"><path d="M224.9 149.0 C224.9 218.3 224.9 277.7 224.9 347.0" fill="none" stroke="#9A9A9A" stroke-width="3"/><circle cx="224.9" cy="149.0" r="5" fill="#9A9A9A" stroke="#fff" stroke-width="1.5"/><circle cx="224.9" cy="347.0" r="5" fill="#9A9A9A" stroke="#fff" stroke-width="1.5"/></g></svg></div><div class="st" data-n="code" data-s="1"><div class="a" style="left:440px;top:62px;width:804px;height:238px;background:#fff;border:1.5px solid #D5D9DE;border-radius:10px"><div class="a" style="left:14px;top:9px;font:700 15px Sans;color:#555555;white-space:nowrap">Code of program 1</div><div class="a hs" style="left:420px;top:14px;width:84px;text-align:center;font:700 13.5px/1.2 Sans;color:#555555;white-space:nowrap">score<br><span style="font-weight:400">program 1</span></div><div class="a hz" style="left:512px;top:14px;width:84px;text-align:center;font:700 13.5px/1.2 Sans;color:#555555;white-space:nowrap">vs. group<br><span style="font-weight:400">8 programs</span></div><div class="a hg" style="left:608px;top:14px;width:88px;text-align:center;font:700 13.5px/1.2 Sans;color:#555555;white-space:nowrap">GRPO<br><span style="font-weight:400">per program</span></div><div class="a hr" style="left:700px;top:14px;width:96px;text-align:center;font:700 13.5px/1.2 Sans;color:#3F6496;white-space:nowrap">RA-GRPO<br><span style="font-weight:400">per line</span></div><div class="a mono ln" style="left:8px;top:60px;width:785px;height:31px;line-height:31px;font-size:15.5px;border-radius:5px;white-space:nowrap"><span style="display:inline-block;width:24px;text-align:right;color:#8C8C8C;margin-right:34px">1</span>&lt;rect x="16" … fill="#E4DEF2"/&gt;</div><div class="a sw" style="left:42px;top:68px;width:16px;height:16px;border-radius:3px;background:#F0A43A"></div><div class="a cs" style="left:424px;top:62px;width:76px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#B85450">.92</div><div class="a cz" style="left:516px;top:62px;width:76px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#B85450">−1.0</div><div class="a cg" style="left:612px;top:62px;width:80px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#555555;font-weight:400">+0.66</div><div class="a cr" style="left:704px;top:62px;width:88px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;background:#F8CECC;color:#B85450">−0.18</div><div class="a mono ln" style="left:8px;top:94px;width:785px;height:31px;line-height:31px;font-size:15.5px;border-radius:5px;white-space:nowrap"><span style="display:inline-block;width:24px;text-align:right;color:#8C8C8C;margin-right:34px">2</span>&lt;text …&gt;Encoder&lt;/text&gt;</div><div class="a sw" style="left:42px;top:102px;width:16px;height:16px;border-radius:3px;background:#5B2A86"></div><div class="a cs" style="left:424px;top:96px;width:76px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#222222">1.00</div><div class="a cz" style="left:516px;top:96px;width:76px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#4E8A3E">+2.6</div><div class="a cg" style="left:612px;top:96px;width:80px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#555555;font-weight:400">+0.66</div><div class="a cr" style="left:704px;top:96px;width:88px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;background:#D5E8D4;color:#4E8A3E">+1.64</div><div class="a mono ln" style="left:8px;top:128px;width:785px;height:31px;line-height:31px;font-size:15.5px;border-radius:5px;white-space:nowrap"><span style="display:inline-block;width:24px;text-align:right;color:#8C8C8C;margin-right:34px">3</span>&lt;rect x="120" y="58" … /&gt;</div><div class="a sw" style="left:42px;top:136px;width:16px;height:16px;border-radius:3px;background:#4BB4C8"></div><div class="a cs" style="left:424px;top:130px;width:76px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#B85450">.80</div><div class="a cz" style="left:516px;top:130px;width:76px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#B85450">−2.6</div><div class="a cg" style="left:612px;top:130px;width:80px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#555555;font-weight:400">+0.66</div><div class="a cr" style="left:704px;top:130px;width:88px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;background:#F8CECC;color:#B85450">−0.96</div><div class="a mono ln" style="left:8px;top:162px;width:785px;height:31px;line-height:31px;font-size:15.5px;border-radius:5px;white-space:nowrap"><span style="display:inline-block;width:24px;text-align:right;color:#8C8C8C;margin-right:34px">4</span>&lt;text …&gt;Decoder&lt;/text&gt;</div><div class="a sw" style="left:42px;top:170px;width:16px;height:16px;border-radius:3px;background:#14532D"></div><div class="a cs" style="left:424px;top:164px;width:76px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#222222">1.00</div><div class="a cz" style="left:516px;top:164px;width:76px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#4E8A3E">+2.6</div><div class="a cg" style="left:612px;top:164px;width:80px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#555555;font-weight:400">+0.66</div><div class="a cr" style="left:704px;top:164px;width:88px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;background:#D5E8D4;color:#4E8A3E">+1.62</div><div class="a mono ln" style="left:8px;top:196px;width:785px;height:31px;line-height:31px;font-size:15.5px;border-radius:5px;white-space:nowrap"><span style="display:inline-block;width:24px;text-align:right;color:#8C8C8C;margin-right:34px">5</span>&lt;path d="M83 60 H115" … /&gt;</div><div class="a sw" style="left:42px;top:204px;width:16px;height:16px;border-radius:3px;background:#9A9A9A"></div><div class="a cs" style="left:424px;top:198px;width:76px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#222222">1.00</div><div class="a cz" style="left:516px;top:198px;width:76px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#4E8A3E">+1.3</div><div class="a cg" style="left:612px;top:198px;width:80px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;color:#555555;font-weight:400">+0.66</div><div class="a cr" style="left:704px;top:198px;width:88px;font:700 16px/28px Sans;text-align:center;font-variant-numeric:tabular-nums;border-radius:5px;height:28px;background:#D5E8D4;color:#4E8A3E">+0.97</div></div></div><div class="st" data-n="beam" data-s="1"><svg class="a" style="left:0;top:0" width="1280" height="624" viewBox="0 0 1280 624"><path style="filter:drop-shadow(0 0 1.2px #fff) drop-shadow(0 0 1.2px #fff) drop-shadow(0 0 1.2px #fff)" d="M332.56 404.72 C 439.56 404.72, 336 206, 437 206" fill="none" stroke="#222222" stroke-width="2.4" stroke-dasharray="7 5"/><polygon style="filter:drop-shadow(0 0 1.2px #fff) drop-shadow(0 0 1.2px #fff) drop-shadow(0 0 1.2px #fff)" points="446,206 435,200 435,212" fill="#222222"/><g class="pick"><circle cx="319.56" cy="404.72" r="10" fill="none" stroke="#fff" stroke-width="5"/><circle cx="319.56" cy="404.72" r="10" fill="none" stroke="#222222" stroke-width="2.6"/></g></svg></div><div class="st" data-n="grp" data-s="1"><div class="a" style="left:440px;top:312px;width:804px;height:200px;background:#fff;border:1.5px solid #D5D9DE;border-radius:10px"><div class="a" style="left:14px;top:9px;font:700 15px Sans;color:#555555;white-space:nowrap">The 8 sampled programs</div><div class="a" style="left:16px;top:36px;width:86px;height:43.0px;border:1.5px solid #3F6496;border-radius:4px;overflow:hidden"><div class="a " style="left:0;top:0;width:86px;height:43.0px;overflow:hidden"><img src="img/out0.png" style="position:absolute;left:0;top:-8.6px;width:86px;height:55.9px"></div></div><div class="a" style="left:16px;top:83.0px;width:89px;text-align:center;font:700 12.5px Sans;color:#3F6496">1</div><div class="a bar" style="left:38px;top:166px;width:45px;height:20px;background:#B85450;border-radius:4px 4px 0 0;transform-origin:50% 100%"></div><div class="a bv" style="left:16px;top:146px;width:89px;text-align:center;font:700 13.5px Sans;color:#B85450;font-variant-numeric:tabular-nums">.80</div><div class="a" style="left:114px;top:36px;width:86px;height:43.0px;border:1.5px solid #D5D9DE;border-radius:4px;overflow:hidden"><div class="a " style="left:0;top:0;width:86px;height:43.0px;overflow:hidden"><img src="img/out1.png" style="position:absolute;left:0;top:-8.6px;width:86px;height:55.9px"></div></div><div class="a" style="left:114px;top:83.0px;width:89px;text-align:center;font:400 12.5px Sans;color:#8C8C8C">2</div><div class="a bar" style="left:136px;top:126px;width:45px;height:60px;background:#9FB6D6;border-radius:4px 4px 0 0;transform-origin:50% 100%"></div><div class="a bv" style="left:114px;top:106px;width:89px;text-align:center;font:700 13.5px Sans;color:#555555;font-variant-numeric:tabular-nums">.99</div><div class="a" style="left:212px;top:36px;width:86px;height:43.0px;border:1.5px solid #D5D9DE;border-radius:4px;overflow:hidden"><div class="a " style="left:0;top:0;width:86px;height:43.0px;overflow:hidden"><img src="img/out2.png" style="position:absolute;left:0;top:-8.6px;width:86px;height:55.9px"></div></div><div class="a" style="left:212px;top:83.0px;width:89px;text-align:center;font:400 12.5px Sans;color:#8C8C8C">3</div><div class="a bar" style="left:234px;top:128px;width:45px;height:58px;background:#9FB6D6;border-radius:4px 4px 0 0;transform-origin:50% 100%"></div><div class="a bv" style="left:212px;top:108px;width:89px;text-align:center;font:700 13.5px Sans;color:#555555;font-variant-numeric:tabular-nums">.98</div><div class="a" style="left:310px;top:36px;width:86px;height:43.0px;border:1.5px solid #D5D9DE;border-radius:4px;overflow:hidden"><div class="a " style="left:0;top:0;width:86px;height:43.0px;overflow:hidden"><img src="img/out3.png" style="position:absolute;left:0;top:-8.6px;width:86px;height:55.9px"></div></div><div class="a" style="left:310px;top:83.0px;width:89px;text-align:center;font:400 12.5px Sans;color:#8C8C8C">4</div><div class="a bar" style="left:332px;top:126px;width:45px;height:60px;background:#9FB6D6;border-radius:4px 4px 0 0;transform-origin:50% 100%"></div><div class="a bv" style="left:310px;top:106px;width:89px;text-align:center;font:700 13.5px Sans;color:#555555;font-variant-numeric:tabular-nums">.99</div><div class="a" style="left:408px;top:36px;width:86px;height:43.0px;border:1.5px solid #D5D9DE;border-radius:4px;overflow:hidden"><div class="a " style="left:0;top:0;width:86px;height:43.0px;overflow:hidden"><img src="img/out4.png" style="position:absolute;left:0;top:-8.6px;width:86px;height:55.9px"></div></div><div class="a" style="left:408px;top:83.0px;width:89px;text-align:center;font:400 12.5px Sans;color:#8C8C8C">5</div><div class="a bar" style="left:430px;top:136px;width:45px;height:50px;background:#9FB6D6;border-radius:4px 4px 0 0;transform-origin:50% 100%"></div><div class="a bv" style="left:408px;top:116px;width:89px;text-align:center;font:700 13.5px Sans;color:#555555;font-variant-numeric:tabular-nums">.94</div><div class="a" style="left:506px;top:36px;width:86px;height:43.0px;border:1.5px solid #D5D9DE;border-radius:4px;overflow:hidden"><div class="a " style="left:0;top:0;width:86px;height:43.0px;overflow:hidden"><img src="img/out5.png" style="position:absolute;left:0;top:-8.6px;width:86px;height:55.9px"></div></div><div class="a" style="left:506px;top:83.0px;width:89px;text-align:center;font:400 12.5px Sans;color:#8C8C8C">6</div><div class="a bar" style="left:528px;top:128px;width:45px;height:58px;background:#9FB6D6;border-radius:4px 4px 0 0;transform-origin:50% 100%"></div><div class="a bv" style="left:506px;top:108px;width:89px;text-align:center;font:700 13.5px Sans;color:#555555;font-variant-numeric:tabular-nums">.98</div><div class="a" style="left:604px;top:36px;width:86px;height:43.0px;border:1.5px solid #D5D9DE;border-radius:4px;overflow:hidden"><div class="a " style="left:0;top:0;width:86px;height:43.0px;overflow:hidden"><img src="img/out6.png" style="position:absolute;left:0;top:-8.6px;width:86px;height:55.9px"></div></div><div class="a" style="left:604px;top:83.0px;width:89px;text-align:center;font:400 12.5px Sans;color:#8C8C8C">7</div><div class="a bar" style="left:626px;top:126px;width:45px;height:60px;background:#9FB6D6;border-radius:4px 4px 0 0;transform-origin:50% 100%"></div><div class="a bv" style="left:604px;top:106px;width:89px;text-align:center;font:700 13.5px Sans;color:#555555;font-variant-numeric:tabular-nums">.99</div><div class="a" style="left:702px;top:36px;width:86px;height:43.0px;border:1.5px solid #D5D9DE;border-radius:4px;overflow:hidden"><div class="a " style="left:0;top:0;width:86px;height:43.0px;overflow:hidden"><img src="img/out7.png" style="position:absolute;left:0;top:-8.6px;width:86px;height:55.9px"></div></div><div class="a" style="left:702px;top:83.0px;width:89px;text-align:center;font:400 12.5px Sans;color:#8C8C8C">8</div><div class="a bar" style="left:724px;top:132px;width:45px;height:54px;background:#9FB6D6;border-radius:4px 4px 0 0;transform-origin:50% 100%"></div><div class="a bv" style="left:702px;top:112px;width:89px;text-align:center;font:700 13.5px Sans;color:#555555;font-variant-numeric:tabular-nums">.96</div><div class="a base" style="left:14px;top:186px;width:774px;height:1.5px;background:#C8C8C8"></div><div class="a mean" style="left:14px;top:133.7px;width:774px;height:0;border-top:2px dashed #222222"></div><div class="a mean" style="left:16px;top:113.7px;font:400 13px Sans;color:#222222;background:#fff;padding:0 3px">group mean</div><div class="a pt2" style="left:250px;top:9px;font:700 15px Sans;color:#B85450;white-space:nowrap">score of the Decoder box in each</div></div></div><div class="st" data-n="res" data-s="1"><div class="a" style="left:36px;top:524px;width:1208px;height:40px;"><div class="a" style="left:0px;top:6px;width:804px;text-align:center;font-size:20px;color:#222222;font-weight:400;line-height:1.25;white-space:nowrap;">Same reward as GRPO: <b style="color:#3F6496">23% lower LPIPS</b> on VFIG-Bench</div></div></div></div><div id="cap"><span></span></div><div id="card"><h1></h1><p></p></div><script>const DATA = {};
+/* Render attribution in training: the four steps of Fig. 2 on its toy group of eight programs (all values are the
+   training code's). Trace: id render to code lines. Match: reference elements to rendered ones. Score: each element,
+   then against the group. Credit: GRPO's one value per program next to RA-GRPO's value per line. */
+window.CLIP = function (A) {
+  A.cam('A', [0, 26, 1]); A.camTo('A', 0);
+  const q = (n, sel) => A.$(n, sel)[0];
+  const ACC = '#3F6496', ACC_L = '#DAE8FC', INK3 = '#8C8C8C';
+  const t0 = A.t; A.t = -9; A.add('steps', 'show', .01); A.t = t0;
+  const chips = A.$('steps', '.stp');
+  function step(k) {
+    A.tween(chips[k], 'backgroundColor', '#F1F3F5', ACC, .4); A.tween(chips[k], 'color', INK3, '#ffffff', .4);
+    if (k) { A.tween(chips[k - 1], 'backgroundColor', ACC, ACC_L, .4); A.tween(chips[k - 1], 'color', '#ffffff', ACC, .4); }
+  }
+  const lines = A.$('code', '.ln'), sw = A.$('code', '.sw'), cs = A.$('code', '.cs'), cz = A.$('code', '.cz'), cg = A.$('code', '.cg'), cr = A.$('code', '.cr');
+  const idr = q('pics', '.idr'), tags = A.$('pics', '.tag');
+  A.say('The model samples 8 programs for one reference image. Take program 1.'); A.settle(1.0);
+  // ---------- 1 trace
+  step(0);
+  A.say('Trace: the id render paints each element in its own color.');
+  A.add(idr, 'fade', .7); A.wait(.9);
+  for (const s of sw) { A.add(s, 'pop', .35); A.wait(.22); }
+  A.settle(1.2);
+  A.say('So every pixel points to the code line that drew it.');
+  const pick = q('beam', '.pick'), bp = q('beam', 'path'), ba = q('beam', 'polygon');
+  A.add(pick, 'pop', .45); A.wait(.6); A.draw(bp, 1.0); A.wait(.95); A.add(ba, 'pop', .3);
+  A.tween(lines[2], 'backgroundColor', '#ffffff', ACC_L, .4); A.settle(1.6);
+  A.off([pick, bp, ba, idr]); A.tween(lines[2], 'backgroundColor', ACC_L, '#ffffff', .4); A.wait(.5);
+  // ---------- 2 match
+  step(1);
+  A.say('Match: each reference element is paired with the element that renders it.');
+  for (const g of A.$('links', '.lk')) {
+    const [p, c1, c2] = g.children;
+    A.add(c1, 'pop', .3); A.wait(.15); A.draw(p, .55); A.wait(.5); A.add(c2, 'pop', .3); A.wait(.1);
+  }
+  A.settle(1.0);
+  A.say('Two pairs disagree: a wrong color and a wrong position.');
+  A.add(tags[0], 'pop', .4); A.wait(.5); A.add(tags[1], 'pop', .4); A.settle(1.4);
+  // ---------- 3 score
+  step(2);
+  A.say('Score: each pair gets a score for appearance and geometry.');
+  A.add(q('code', '.hs'), 'fade', .4); A.wait(.3);
+  for (const c of cs) { A.add(c, 'pop', .35); A.wait(.22); }
+  A.settle(1.3);
+  A.say('Then each element is compared across the 8 programs.');
+  const bars = A.$('grp', '.bar'), bvs = A.$('grp', '.bv');
+  A.add(q('grp', '.pt2'), 'fade', .4); A.wait(.3);
+  const tb = A.t; bars.forEach((b, k) => { A.add(b, 'show', .01); A.t = tb + k * .1 + .4; A.add(bvs[k], 'fade', .3); A.t = tb; });
+  A.hook(now => bars.forEach((b, k) => { b.style.transform = `scaleY(${Math.max(.001, A.out(A.clamp((now - tb - k * .1) / .5)))})`; }), tb + 1.3);
+  A.t = tb + 1.3; A.add(A.$('grp', '.mean'), 'fade', .4); A.settle(1.0);
+  A.say('Program 1 draws the Decoder box worst, far below the group.');
+  A.bump(bvs[0]); A.wait(.6); A.add(q('code', '.hz'), 'fade', .4); A.add(cz[2], 'pop', .45); A.settle(1.2);
+  for (const k of [0, 1, 3, 4]) { A.add(cz[k], 'pop', .35); A.wait(.2); }
+  A.wait(.8);
+  // ---------- 4 credit
+  step(3);
+  A.say('Credit: GRPO gives every line the score of the whole program.');
+  A.add(q('code', '.hg'), 'fade', .4); A.wait(.3);
+  for (const c of cg) { A.add(c, 'pop', .3); A.wait(.14); }
+  A.settle(1.3);
+  A.say('RA-GRPO mixes it with the score of what each line draws.');
+  A.add(q('code', '.hr'), 'fade', .4); A.wait(.3);
+  for (const c of cr) { A.add(c, 'pop', .4); A.wait(.3); }
+  A.settle(1.4);
+  A.say('The two lines that drew the errors are pushed down. The rest are rewarded.');
+  A.bump(cr[0]); A.wait(.5); A.bump(cr[2]); A.settle(1.6);
+  A.add('res', 'fade', .6); A.wait(2.4);
+  return {title: 'Render Attribution in Training', sub: 'RA-GRPO: every line gets the credit of what it draws'};
+};
+
+/* Shared engine of the short clips (structure credit, agent tools). A clip is one or more paper figures placed on a
+   canvas (build_clip.py); their own elements are revealed step by step with a moving camera and one caption per step.
+   Every frame is a pure function of time, so the same file plays on the project page and is captured for the mp4.
+   A clip script is a function CLIP(A) that fills the timeline through A. */
+document.fonts.ready.then(function () {
+  'use strict';
+  const VIDEO = location.search.includes('video'), PX = 4 / 3;
+  const cam = document.getElementById('cam'), capEl = document.querySelector('#cap span'), card = document.getElementById('card');
+  const W = [...document.querySelectorAll('.st')];
+  const NS = 'http://www.w3.org/2000/svg';
+  const clamp = v => Math.max(0, Math.min(1, v)), ease = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2,
+    out = p => 1 - Math.pow(1 - p, 3), back = p => { const c = 1.70158; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
+  const hex = c => { const m = c.match(/[\d.]+/g).map(Number); return '#' + m.slice(0, 3).map(v => Math.round(v).toString(16).padStart(2, '0')).join(''); };
+  const mix = (a, b, q) => '#' + [1, 3, 5].map(k => Math.round(parseInt(a.substr(k, 2), 16) * (1 - q) + parseInt(b.substr(k, 2), 16) * q).toString(16).padStart(2, '0')).join('');
+
+  const cr = cam.getBoundingClientRect();
+  function bbox(node) {
+    let a = [1e9, 1e9, -1e9, -1e9];
+    const kids = node.matches('.st') ? [...node.querySelectorAll('*')] : [node];
+    for (const k of kids) { const r = k.getBoundingClientRect(); if (!r.width && !r.height) continue; a = [Math.min(a[0], r.left - cr.left), Math.min(a[1], r.top - cr.top), Math.max(a[2], r.right - cr.left), Math.max(a[3], r.bottom - cr.top)]; }
+    return a;
+  }
+  const NAMED = {}; W.forEach(w => { if (w.dataset.n) NAMED[w.dataset.n] = w; });
+  const T = new Map();   // node -> {node, wrap, bb, key, bumps}
+  function tgt(x) {
+    const node = typeof x === 'number' ? W[x] : (typeof x === 'string' ? NAMED[x] : x);
+    if (!node) throw new Error('no element ' + x);
+    if (!T.has(node)) {
+      const wrap = node.classList.contains('st');
+      T.set(node, {node, wrap, bb: bbox(node), key: null, bumps: []});
+      if (!wrap) node.closest('.st').dataset.sub = 1;
+    }
+    return T.get(node);
+  }
+  let t = VIDEO ? 2.9 : 1.5;   // the page opens on a short title card, then the scene builds from empty
+  const cams = [], caps = [], draws = [], tweens = [], hooks = [], ends = [];
+  const CAM = {};
+  const A = {
+    W, PX, VIDEO, mix, clamp, ease, out, back,
+    get t() { return t; }, set t(v) { t = v; },
+    q: (i, sel) => [...W[i].querySelectorAll(sel)],
+    find: s => W.findIndex(w => w.textContent.includes(s)),
+    add(x, kind, d = .45, o = {}) { for (const j of [].concat(x)) tgt(j).key = Object.assign({t, d, kind}, o); },
+    bump(x) { tgt(x).bumps.push(t); },
+    off(x) { for (const j of [].concat(x)) tgt(j).key.off = t; },
+    n: s => NAMED[s], $: (s, sel) => [...NAMED[s].querySelectorAll(sel)],
+    wait(s) { t += s; },
+    cam(k, v) { CAM[k] = v; },
+    camTo(k, d = 1.3) { cams.push({t, d, k}); },
+    // the camera that shows the box (x, y, w, h in pt) as large as the 1280 x 624 stage allows
+    view(x, y, w, h, m = 20) { const s = Math.min((1280 - 2 * m) / (w * PX), (624 - 2 * m) / (h * PX)); return [640 - (x + w / 2) * PX * s, 312 - (y + h / 2) * PX * s, s]; },
+    say(s) { caps.push({t, s}); capT = t; capW = s.replace(/<[^>]+>/g, '').split(' ').length; t += .45; },
+    settle(x = .8) { t = Math.max(t + x, capT + 1.5 + .23 * capW); },
+    // a stroke (line, polyline or path inside an svg) drawn along its length; dashes stay dashed
+    draw(node, d) {
+      const svg = node.closest('svg'), id = 'm' + draws.length;
+      let dd = node.getAttribute('d');
+      if (node.tagName === 'line') dd = `M${node.getAttribute('x1')} ${node.getAttribute('y1')} L${node.getAttribute('x2')} ${node.getAttribute('y2')}`;
+      if (node.tagName === 'polyline') dd = 'M' + node.getAttribute('points').trim().split(/\s+/).join(' L');
+      const mask = mk('mask', {id, maskUnits: 'userSpaceOnUse', x: -50, y: -50, width: 3000, height: 3000});
+      const mp = mk('path', {d: dd, fill: 'none', stroke: '#fff', 'stroke-width': 9, 'stroke-linecap': 'butt'});
+      mask.appendChild(mp); svg.insertBefore(mask, svg.firstChild); node.setAttribute('mask', `url(#${id})`);
+      const len = mp.getTotalLength(); mp.setAttribute('stroke-dasharray', len); mp.setAttribute('stroke-dashoffset', len);
+      draws.push({t, d, m: mp, len}); tgt(node).key = {t, d: .01, kind: 'show'};
+      return {len, at: q => mp.getPointAtLength(len * q)};
+    },
+    // a style property that changes from one color to another
+    tween(node, prop, from, to, d = .5) { tweens.push({node, prop, from, to, t, d, later: tweens.some(o => o.node === node && o.prop === prop)}); ends.push(t + d); },
+    hook(f, end) { hooks.push(f); if (end) ends.push(end); },
+    rest(i, kind = 'fade', d = .45, o = {}) { for (const n of W[i].querySelectorAll('svg > *')) if (!T.has(n) && !/^(defs|mask)$/.test(n.tagName)) tgt(n).key = Object.assign({t, d, kind}, o); },
+    mk, el(html, parent) { const e = document.createElement('div'); e.className = 'a'; e.innerHTML = html; (parent || cam).appendChild(e); return e; },
+  };
+  let capT = 0, capW = 0;
+  function mk(tag, at) { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); return e; }
+
+  const META = window.CLIP(A) || {};
+  const T_END = t;
+  if (VIDEO) t += 3.0; else if (CAM.F) { cams.push({t, d: .7, k: 'F'}); caps.push({t, s: ''}); t += .75; } else t += .4;
+  const DUR = t, T0 = 0;
+  if (META.capLift) capEl.parentNode.style.bottom = META.capLift + 'px';   // the caption sits right under a short scene
+  if (!VIDEO) { card.querySelector('h1').textContent = META.title; card.querySelector('p').textContent = META.sub; }
+  for (const g of T.values()) if (!g.key) throw new Error('target without keyframe');
+  W.forEach((w, i) => { if (!T.has(w) && !w.dataset.sub) throw new Error('element not in timeline: ' + i); if (!T.has(w)) w.style.opacity = 1; });
+
+  function apply(g, now) {
+    const k = g.key, raw = (now - k.t) / k.d, p = clamp(raw), s = g.node.style, [x0, y0, x1, y1] = g.bb;
+    let op = 1, tr = '', clip = '';
+    if (raw <= 0) op = 0;
+    else if (k.kind === 'fade') op = out(p);
+    else if (k.kind === 'pop') { op = clamp(p * 2.5); tr = `scale(${.55 + .45 * back(p)})`; }
+    else if (k.kind === 'slide') { op = out(p); const e = 1 - out(p); tr = `translate(${k.dx * e}px,${k.dy * e}px)`; }
+    else if (k.kind === 'wipe') {
+      const e = ease(p), m = 4, a = [x0 - m, y0 - m, x1 + m, y1 + m];
+      if (k.dir === 'r') a[2] = a[0] + (a[2] - a[0]) * e; else a[3] = a[1] + (a[3] - a[1]) * e;
+      clip = `polygon(${a[0]}px ${a[1]}px,${a[2]}px ${a[1]}px,${a[2]}px ${a[3]}px,${a[0]}px ${a[3]}px)`;
+    }
+    if (k.off != null) op *= 1 - clamp((now - k.off) / .4);
+    let b = 1; for (const bt of g.bumps) { const q = (now - bt) / .45; if (q > 0 && q < 1) b = 1 + .4 * Math.sin(Math.PI * q); }
+    if (b !== 1) tr += ` scale(${b})`;
+    s.opacity = op;
+    if (g.wrap) { s.transformOrigin = `${(x0 + x1) / 2}px ${(y0 + y1) / 2}px`; s.transform = tr || 'none'; s.clipPath = clip || 'none'; }
+    else { s.transformBox = 'fill-box'; s.transformOrigin = 'center'; s.transform = tr || 'none'; }
+  }
+  function render(now) {
+    for (const g of T.values()) apply(g, now);
+    let i = 0; while (i + 1 < cams.length && cams[i + 1].t <= now) i++;
+    const c = cams[i], to = CAM[c.k], from = i ? CAM[cams[i - 1].k] : to, e = c.d ? ease(clamp((now - c.t) / c.d)) : 1, v = from.map((f, j) => f + (to[j] - f) * e);
+    cam.style.transform = `translate(${v[0]}px,${v[1]}px) scale(${v[2]})`;
+    let j = -1; while (j + 1 < caps.length && caps[j + 1].t <= now) j++;
+    const cur = j >= 0 ? caps[j] : null, nx = caps[j + 1];
+    if (capEl._s !== (cur ? cur.s : '')) { capEl._s = cur ? cur.s : ''; capEl.innerHTML = capEl._s; }
+    capEl.parentNode.style.visibility = cur && cur.s ? 'visible' : 'hidden';   // the bar must not cover the static figure at the end
+    capEl.style.opacity = cur ? Math.min(clamp((now - cur.t) / .3), nx ? clamp((nx.t - now) / .2) : 1) : 0;
+    for (const dr of draws) dr.m.setAttribute('stroke-dashoffset', dr.len * (1 - ease(clamp((now - dr.t) / dr.d))));
+    for (const w of tweens) if (!w.later || now >= w.t) w.node.style[w.prop] = mix(w.from, w.to, ease(clamp((now - w.t) / w.d)));
+    for (const h of hooks) h(now, T_END);
+    if (!VIDEO) card.style.opacity = 1 - clamp((now - .9) / .5);
+    if (VIDEO) {
+      const endc = now > T_END;
+      card.querySelector('h1').textContent = endc ? 'Who Drew That Pixel?' : META.title;
+      card.querySelector('p').textContent = endc ? 'Paper, code and models: render-attribution.github.io' : META.sub;
+      card.style.opacity = endc ? clamp((now - T_END) / .6) : 1 - clamp((now - 2.2) / .6);
+    }
+  }
+  // ---- player (the same interface as the teaser)
+  let now = T0, playing = false, last = 0, rate = 1;
+  const F = CAM.F || [0, 0, 1], fh = +document.body.dataset.fh || 0;
+  const TZ = window.TZ = {dur: DUR, onstate: null, caps, endPad: 100 * (fh * PX * F[2] + 2 * F[1]) / 1280,
+    ends: [...T.values()].map(g => g.key.t + g.key.d).concat(draws.map(d => d.t + d.d), ends),
+    seek(v) { now = Math.max(T0, Math.min(DUR, v)); render(now); emit(); },
+    play() { if (now >= DUR) now = T0; if (!playing) { playing = true; last = performance.now(); requestAnimationFrame(tick); } emit(); },
+    pause() { playing = false; emit(); },
+    get t() { return now; }, get rate() { return rate; }, set rate(v) { rate = v; emit(); }, get playing() { return playing; }, get done() { return now >= DUR; }};
+  function emit() { if (TZ.onstate) TZ.onstate(); }
+  function tick(ts) { if (!playing) return; now = Math.min(DUR, now + rate * (ts - last) / 1000); last = ts; render(now); if (now >= DUR) playing = false; emit(); if (playing) requestAnimationFrame(tick); }
+  if (location.search.includes('end')) now = DUR;
+  render(now); window.TZready = true;
+});
+</script></body></html>
